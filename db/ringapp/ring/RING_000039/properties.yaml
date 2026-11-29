@@ -686,6 +686,18 @@ PROP_000066:
   reason_right: 'Logic 49: principal ideal ring on the right <==> Bezout on the right
     and Noetherian on the right'
   ring: RING_000039
+PROP_000067:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 35863
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000067
+  reason_left: 'Logic (rings) 227: \(NOT "Bezout" on the left\) <=== \(NOT "distributive"
+    on the left\) AND \( "quasi-duo" on the left\).'
+  reason_right: 'Logic (rings) 227: \(NOT "Bezout" on the right\) <=== \(NOT "distributive"
+    on the right\) AND \( "quasi-duo" on the right\).'
+  ring: RING_000039
 PROP_000068:
   citation_left: []
   citation_right: []
@@ -956,6 +968,18 @@ PROP_000094:
     on the left\).'
   reason_right: 'Logic (rings) 478: \( "Ore ring" on the right\) <=== \( "co-Hopfian"
     on the right\).'
+  ring: RING_000039
+PROP_000096:
+  citation_left:
+  - CITE_000749
+  citation_right:
+  - CITE_000749
+  crosstable_pk: 35855
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000096
+  reason_left: null
+  reason_right: null
   ring: RING_000039
 PROP_000097:
   citation_left: []

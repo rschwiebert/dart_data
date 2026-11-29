@@ -797,6 +797,17 @@ PROP_000083:
   reason_right: 'Logic (rings) 237: \(NOT "cohopfian" on the right\) <=== \(NOT "division
     ring" \) AND \( "domain" \).'
   ring: RING_000073
+PROP_000084:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 35864
+  has_on_left: null
+  has_on_right: false
+  property: PROP_000084
+  reason_left: null
+  reason_right: 'Logic (rings) 111: \(NOT "duo" on the right\) <=== \(NOT "quasi-duo"
+    on the right\).'
+  ring: RING_000073
 PROP_000085:
   citation_left: []
   citation_right: []
@@ -885,6 +896,17 @@ PROP_000095:
     \(NOT "cohopfian" on the left\) AND \( "Dedekind finite" \).'
   reason_right: 'Logic (rings) 203: \(NOT "principally injective" on the right\) <===
     \(NOT "cohopfian" on the right\) AND \( "Dedekind finite" \).'
+  ring: RING_000073
+PROP_000096:
+  citation_left: []
+  citation_right:
+  - CITE_000751
+  crosstable_pk: 35861
+  has_on_left: null
+  has_on_right: false
+  property: PROP_000096
+  reason_left: null
+  reason_right: null
   ring: RING_000073
 PROP_000097:
   citation_left: []
