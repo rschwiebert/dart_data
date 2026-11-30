@@ -780,6 +780,18 @@ PROP_000083:
   reason_left: 'Logic 237: division ring <==> cohopfian on the right and domain'
   reason_right: 'Logic 237: division ring <==> cohopfian on the right and domain'
   ring: RING_000066
+PROP_000084:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 35871
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000084
+  reason_left: 'Logic (rings) 111: \(NOT "duo" on the left\) <=== \(NOT "quasi-duo"
+    on the left\).'
+  reason_right: 'Logic (rings) 111: \(NOT "duo" on the right\) <=== \(NOT "quasi-duo"
+    on the right\).'
+  ring: RING_000066
 PROP_000085:
   citation_left: []
   citation_right: []
@@ -892,13 +904,13 @@ PROP_000096:
   citation_left: []
   citation_right: []
   crosstable_pk: 35862
-  has_on_left: true
-  has_on_right: true
+  has_on_left: false
+  has_on_right: false
   property: PROP_000096
-  reason_left: 'relationlogic.dl: ring=66 has property=96 on the left because it is
-    IMAGE_OF ring=126 which has property=96'
-  reason_right: 'relationlogic.dl: ring=66 has property=96 on the right because it
-    is IMAGE_OF ring=126 which has property=96'
+  reason_left: 'Logic (rings) 641: \(NOT "quasi-duo" on the left\) <=== \(NOT "division
+    ring" \) AND \( "primitive" on the left\).'
+  reason_right: 'Logic (rings) 641: \(NOT "quasi-duo" on the right\) <=== \(NOT "division
+    ring" \) AND \( "primitive" on the right\).'
   ring: RING_000066
 PROP_000097:
   citation_left: []
