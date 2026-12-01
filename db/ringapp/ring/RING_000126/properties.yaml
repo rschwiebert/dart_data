@@ -571,6 +571,18 @@ PROP_000082:
   reason_right: 'Logic 390: perfect on the right <==> max ring on the right and orthogonally
     finite and $\pi$-regular'
   ring: RING_000126
+PROP_000084:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 35872
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000084
+  reason_left: 'relationlogic.dl: ring=126 lacks property=84 on the left because ring=66
+    lacks property=84 on the left and is IMAGE_OF ring=126'
+  reason_right: 'relationlogic.dl: ring=126 lacks property=84 on the right because
+    ring=66 lacks property=84 on the right and is IMAGE_OF ring=126'
+  ring: RING_000126
 PROP_000085:
   citation_left: []
   citation_right: []
