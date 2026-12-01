@@ -34,6 +34,25 @@ METAPROP_000004:
   metaproperty: METAPROP_000004
   property: PROP_000084
   relation: null
+METAPROP_000007:
+  citation:
+  - 748
+  commutative_only: false
+  crosstable_pk: 1101
+  example: null
+  has_metaproperty: true
+  metaproperty: METAPROP_000007
+  property: PROP_000084
+  relation: null
+METAPROP_000008:
+  citation: []
+  commutative_only: false
+  crosstable_pk: 1104
+  example: null
+  has_metaproperty: true
+  metaproperty: METAPROP_000008
+  property: PROP_000084
+  relation: null
 METAPROP_000012:
   citation: []
   commutative_only: false

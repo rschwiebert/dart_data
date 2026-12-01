@@ -946,6 +946,18 @@ PROP_000095:
   reason_right: 'Logic (rings) 417: \(NOT "principally injective" on the right\) <===
     \(NOT "Artinian" on the left\) AND \( "ACC annihilator" on the right\).'
   ring: RING_000195
+PROP_000096:
+  citation_left:
+  - CITE_000749
+  citation_right:
+  - CITE_000749
+  crosstable_pk: 35858
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000096
+  reason_left: null
+  reason_right: null
+  ring: RING_000195
 PROP_000097:
   citation_left: []
   citation_right: []

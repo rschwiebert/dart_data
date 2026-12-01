@@ -551,6 +551,17 @@ PROP_000050:
   reason_right: 'Logic (rings) 132: \(NOT "semiregular" \) <=== \(NOT "top regular"
     \).'
   ring: RING_000198
+PROP_000051:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 35853
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000051
+  reason_left: 'relationlogic.dl: ring=198 has property=51 because it is POLYNOMIAL_RING_OF
+    ring=5 which has property=51'
+  reason_right: symmetry with left side
+  ring: RING_000198
 PROP_000052:
   citation_left: []
   citation_right: []

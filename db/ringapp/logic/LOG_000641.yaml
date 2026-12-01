@@ -1,0 +1,9 @@
+active: true
+citation:
+- CITE_000747
+concs: ring_deduced("has",0,2)
+hyps: ring_deduced("has",3,74) AND ring_deduced("has",3,96)
+readable: ring is primitive on the right AND ring is quasi-duo on the right ===> ring
+  is division ring
+symmetric: false
+variety: 0
