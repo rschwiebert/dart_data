@@ -1141,3 +1141,33 @@ RINGRELATION_000231:
   note: ''
   relation_type: SUBRING_OF
   second: RING_000157
+RINGRELATION_000235:
+  first: RING_000222
+  note: ''
+  relation_type: SUBRING_OF
+  second: RING_000223
+RINGRELATION_000236:
+  first: RING_000222
+  note: ''
+  relation_type: IMAGE_OF
+  second: RING_000223
+RINGRELATION_000237:
+  first: RING_000223
+  note: ''
+  relation_type: POWER_SERIES_OF
+  second: RING_000222
+RINGRELATION_000238:
+  first: RING_000044
+  note: ''
+  relation_type: SUBRING_OF
+  second: RING_000222
+RINGRELATION_000239:
+  first: RING_000222
+  note: ''
+  relation_type: SUBRING_OF
+  second: RING_000176
+RINGRELATION_000240:
+  first: RING_000209
+  note: Specifically, $R_{222}/J(R)\cong R_{209}$
+  relation_type: IMAGE_OF
+  second: RING_000222

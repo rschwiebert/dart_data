@@ -1,0 +1,12 @@
+citation:
+- CITE_000754
+description: The power series ring of <a href="/rings/ring/222">$R_{222}$</a>
+is_commutative: false
+keywords:
+- KWD_000008
+- KWD_000012
+- KWD_000007
+krull_dim: (unknown)
+name: $R_{222}[[X]]$
+notes: null
+optional_template: ''
