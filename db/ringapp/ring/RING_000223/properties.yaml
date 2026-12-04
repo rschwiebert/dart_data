@@ -535,11 +535,12 @@ PROP_000067:
   citation_right: []
   crosstable_pk: 36215
   has_on_left: false
-  has_on_right: null
+  has_on_right: false
   property: PROP_000067
   reason_left: 'relationlogic.dl: ring=223 lacks property=67 on the left because ring=222
     lacks property=67 on the left and is IMAGE_OF ring=223'
-  reason_right: null
+  reason_right: 'relationlogic.dl: ring=223 lacks property=67 on the right because
+    ring=222 lacks property=67 on the right and is IMAGE_OF ring=223'
   ring: RING_000223
 PROP_000068:
   citation_left: []
@@ -717,11 +718,12 @@ PROP_000096:
   citation_right: []
   crosstable_pk: 36116
   has_on_left: true
-  has_on_right: null
+  has_on_right: true
   property: PROP_000096
   reason_left: 'relationlogic.dl: ring=223 has property=96 on the left because it
     is POWER_SERIES_OF ring=222 which has property=96'
-  reason_right: null
+  reason_right: 'relationlogic.dl: ring=223 has property=96 on the right because it
+    is POWER_SERIES_OF ring=222 which has property=96'
   ring: RING_000223
 PROP_000103:
   citation_left: []

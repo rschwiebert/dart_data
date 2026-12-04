@@ -693,11 +693,12 @@ PROP_000067:
   citation_right: []
   crosstable_pk: 36211
   has_on_left: false
-  has_on_right: null
+  has_on_right: false
   property: PROP_000067
   reason_left: 'Logic (rings) 227: \(NOT "Bezout" on the left\) <=== \(NOT "distributive"
     on the left\) AND \( "quasi-duo" on the left\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 227: \(NOT "Bezout" on the right\) <=== \(NOT "distributive"
+    on the right\) AND \( "quasi-duo" on the right\).'
   ring: RING_000222
 PROP_000068:
   citation_left: []
@@ -868,21 +869,22 @@ PROP_000096:
   citation_right: []
   crosstable_pk: 36012
   has_on_left: true
-  has_on_right: null
+  has_on_right: true
   property: PROP_000096
   reason_left: null
-  reason_right: null
+  reason_right: $R/J(R)$ is commutative, hence quasi-duo, therefore so is $R$.
   ring: RING_000222
 PROP_000097:
   citation_left: []
   citation_right: []
   crosstable_pk: 36220
   has_on_left: false
-  has_on_right: null
+  has_on_right: true
   property: PROP_000097
-  reason_left: The sequence $e_{12}, e_{23}, e_{34}],\ldots$ does not have any initial
+  reason_left: The sequence $e_{12}, e_{23}, e_{34},\ldots$ does not have any initial
     segment with product 0
-  reason_right: null
+  reason_right: The image of the far right transform is finite dimensional, and every
+    transform on the left reduces the dimension by 1, eventually crushing it to 0
   ring: RING_000222
 PROP_000103:
   citation_left: []
@@ -1370,6 +1372,28 @@ PROP_000161:
     \(NOT "discrete valuation ring" \).'
   reason_right: 'Logic (rings) 495: \(NOT "complete discrete valuation ring" \) <===
     \(NOT "discrete valuation ring" \).'
+  ring: RING_000222
+PROP_000162:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36242
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000162
+  reason_left: 'Logic (rings) ?: \(NOT "anti-automorphic" \) <=== +disconnected0().'
+  reason_right: 'Logic (rings) ?: \(NOT "anti-automorphic" \) <=== +disconnected0().'
+  ring: RING_000222
+PROP_000163:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36243
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000163
+  reason_left: 'Logic (rings) 496: \(NOT "involutive" \) <=== \(NOT "anti-automorphic"
+    \).'
+  reason_right: 'Logic (rings) 496: \(NOT "involutive" \) <=== \(NOT "anti-automorphic"
+    \).'
   ring: RING_000222
 PROP_000164:
   citation_left: []
