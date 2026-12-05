@@ -1406,6 +1406,17 @@ PROP_000137:
   reason_left: 'Logic 410: normal domain ===> N-1'
   reason_right: 'Logic 410: normal domain ===> N-1'
   ring: RING_000129
+PROP_000138:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36245
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000138
+  reason_left: 'ringspeclogic.dl: ring=129 lacks property=138 on the left as a special
+    case of 137'
+  reason_right: symmetry with left side
+  ring: RING_000129
 PROP_000139:
   citation_left: []
   citation_right: []
