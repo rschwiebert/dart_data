@@ -1,7 +1,9 @@
 citation:
 - CITE_000106
-description: Let $k$ be any simple ring of characteristic $0$, and let $d$ be a non-inner
-  derivation on $k$. the differential polynomial ring $R=k[x;d]$.
+description: Let $k$ be a $\mathbb Q$ algebra, and let $d$ be a non-inner derivation
+  on $k$, and suppose $k$ is $d$-simple (meaning that for all ideals $I\lhd k$, $d(I)\subseteq
+  I$ implies $I=\{0\}$ or $I=k$.) The required ring is the differential polynomial
+  ring $R=k[x;d]$.
 is_commutative: false
 keywords:
 - KWD_000019
