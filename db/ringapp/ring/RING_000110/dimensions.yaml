@@ -19,6 +19,15 @@ DIM_000002:
     ring is not Artinian on the right'
   right_dimension: $\infty$
   ring: RING_000110
+DIM_000003:
+  citation: []
+  crosstable_pk: 765
+  dimension_type: DIM_000003
+  left_dimension: $\aleph_0$
+  reason_left: null
+  reason_right: null
+  right_dimension: $\aleph_0$
+  ring: RING_000110
 DIM_000006:
   citation: []
   crosstable_pk: 586

@@ -1,12 +1,8 @@
-citation:
-- CITE_000081
-description: Let $s$ be a field endomorphism from a countably infinite field $k$ to
-  $k$ such that the image $L$ has infinite index in $k$. Define multiplication on
-  $R=k\times k$ by $(x,y)(x',y')=(xx',s(x)y'+yx')$. $R$ is the ring
-is_commutative: false
-keywords:
-- KWD_000004
-krull_dim: '0'
-name: Right-not-left coherent ring
+citation: []
+description: ''
+is_commutative: null
+keywords: []
+krull_dim: null
+name: recycle
 notes: null
 optional_template: ''
