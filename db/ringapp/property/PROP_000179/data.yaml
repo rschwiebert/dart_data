@@ -1,0 +1,7 @@
+citation:
+- CITE_000755
+commutative_only: false
+definition: A ring is right mininjective if every module homomorphism $T_R\to R_R$
+  from a minimal right ideal $T$ extends to a module homomorphism $R_R\to R_R$.
+name: mininjective
+symmetric: false

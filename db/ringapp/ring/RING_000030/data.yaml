@@ -1,8 +1,14 @@
 citation:
+- CITE_000083
 - CITE_000112
-description: Triangular ring $\begin{bmatrix}\mathbb Z&\mathbb Z/(2)\\ 0&\mathbb Z/(2)\end{bmatrix}$
+description: 'The ring $R$ is the triangular ring $\begin{bmatrix}\mathbb Z&\mathbb
+  Z/(2)\\ 0&\mathbb Z/(2)\end{bmatrix}$.  This is isomorphic to the following construction:
+  $S=\{a,b\}$ be the semigroup with $a^2=ab=a$,$b^2=ba=b$. Make the semigroup ring
+  $T=F_2[S]$. Make the Dorroh extension $R=D(\mathbb Z,T)$. $R$ is the ring.'
 is_commutative: false
 keywords:
+- KWD_000020
+- KWD_000010
 - KWD_000004
 krull_dim: null
 name: Right-not-left nonsingular ring

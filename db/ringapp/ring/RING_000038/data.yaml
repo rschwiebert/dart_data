@@ -1,6 +1,7 @@
 citation:
 - CITE_000295
 - CITE_000407
+- CITE_000760
 description: Let $\sigma:k\to k$ be a field endomorphism of a countable field $k$
   such that $\infty > n=[k:\sigma(k)]>1$. $k[x;\sigma]$ is the twisted polynomial
   ring where $xa:=\sigma(a)x$ for all $a$ in $k$. The ring is $k[x;\sigma]/(x^2)$.

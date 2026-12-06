@@ -844,6 +844,18 @@ PROP_000093:
   reason_right: 'Logic 139: free ideal ring on the left or right ===> semi free ideal
     ring'
   ring: RING_000031
+PROP_000096:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36269
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000096
+  reason_left: 'Logic (rings) 641: \(NOT "quasi-duo" on the left\) <=== \(NOT "division
+    ring" \) AND \( "primitive" on the left\).'
+  reason_right: 'Logic (rings) 641: \(NOT "quasi-duo" on the right\) <=== \(NOT "division
+    ring" \) AND \( "primitive" on the right\).'
+  ring: RING_000031
 PROP_000097:
   citation_left: []
   citation_right: []
@@ -1467,4 +1479,16 @@ PROP_000177:
     "essential socle" on the left\).'
   reason_right: 'Logic (rings) 552: \(NOT "semi-Artinian" on the right\) <=== \(NOT
     "essential socle" on the right\).'
+  ring: RING_000031
+PROP_000179:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36270
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000179
+  reason_left: 'Logic (rings) 643: \( "mininjective" on the left\) <=== \( "simple-injective"
+    on the left\).'
+  reason_right: 'Logic (rings) 643: \( "mininjective" on the right\) <=== \( "simple-injective"
+    on the right\).'
   ring: RING_000031

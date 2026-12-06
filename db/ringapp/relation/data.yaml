@@ -463,11 +463,6 @@ RINGRELATION_000094:
   note: ''
   relation_type: IMAGE_OF
   second: RING_000105
-RINGRELATION_000095:
-  first: RING_000125
-  note: ''
-  relation_type: IMAGE_OF
-  second: RING_000044
 RINGRELATION_000096:
   first: RING_000057
   note: ''

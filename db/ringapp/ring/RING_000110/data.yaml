@@ -1,13 +1,17 @@
 citation:
 - CITE_000295
+- CITE_000081
+- CITE_000760
 description: Let $\sigma:k\to k$ be a field endomorphism of a countable field $k$
-  such that $\infty =[k:\sigma(k)]>1$. $k[x;\sigma]$ is the twisted polynomial ring
-  where $xa:=\sigma(a)x$ for all $a$ in $k$. The ring is $k[x;\sigma]/(x^2)$.
+  such that $\infty =[k:\sigma(k)]$. $k[x;\sigma]$ is the twisted polynomial ring
+  where $xa:=\sigma(a)x$ for all $a$ in $k$. The ring is $k[x;\sigma]/(x^2)$.  (The
+  construction found in the Lectures on Modules and Rings p. 139 is the opposite ring
+  of this.)
 is_commutative: false
 keywords:
 - KWD_000003
 - KWD_000027
 krull_dim: '0'
-name: $k[x;\sigma]/(x^2)$ (not right Artinian)
+name: Left-not-right coherent ring
 notes: null
 optional_template: ''

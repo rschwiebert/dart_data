@@ -949,10 +949,11 @@ PROP_000095:
   citation_right:
   - CITE_000295
   crosstable_pk: 14373
-  has_on_left: null
+  has_on_left: false
   has_on_right: true
   property: PROP_000095
-  reason_left: null
+  reason_left: 'Logic (rings) 644: \(NOT "principally injective" on the left\) <===
+    \(NOT "mininjective" on the left\).'
   reason_right: null
   ring: RING_000038
 PROP_000096:
@@ -1650,4 +1651,16 @@ PROP_000178:
     socle" on the left\) AND \( "simple socle" on the left\).'
   reason_right: 'Logic (rings) 581: \( "subdirectly irreducible" \) <=== \( "essential
     socle" on the left\) AND \( "simple socle" on the left\).'
+  ring: RING_000038
+PROP_000179:
+  citation_left:
+  - CITE_000760
+  citation_right: []
+  crosstable_pk: 36276
+  has_on_left: false
+  has_on_right: true
+  property: PROP_000179
+  reason_left: null
+  reason_right: 'Logic (rings) 644: \( "mininjective" on the right\) <=== \( "principally
+    injective" on the right\).'
   ring: RING_000038

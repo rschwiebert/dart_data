@@ -1339,3 +1339,15 @@ PROP_000177:
   reason_right: 'Logic (rings) 559: \(NOT "semi-Artinian" on the right\) <=== \(NOT
     "Artinian" on the right\) AND \( "Noetherian" on the right\).'
   ring: RING_000201
+PROP_000179:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36427
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000179
+  reason_left: 'relationlogic.dl: ring=201 has property=179 on the left because it
+    is POLYNOMIAL_RING_OF ring=199 which has property=179'
+  reason_right: 'relationlogic.dl: ring=201 has property=179 on the right because
+    it is POLYNOMIAL_RING_OF ring=199 which has property=179'
+  ring: RING_000201

@@ -959,6 +959,17 @@ PROP_000094:
   reason_right: 'Logic (rings) 478: \( "Ore ring" on the right\) <=== \( "co-Hopfian"
     on the right\).'
   ring: RING_000044
+PROP_000095:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36278
+  has_on_left: false
+  has_on_right: null
+  property: PROP_000095
+  reason_left: 'Logic (rings) 644: \(NOT "principally injective" on the left\) <===
+    \(NOT "mininjective" on the left\).'
+  reason_right: null
+  ring: RING_000044
 PROP_000096:
   citation_left: []
   citation_right: []
@@ -1065,12 +1076,24 @@ PROP_000107:
   citation_left: []
   citation_right: []
   crosstable_pk: 30063
-  has_on_left: null
+  has_on_left: false
   has_on_right: true
   property: PROP_000107
-  reason_left: null
+  reason_left: 'Logic (rings) 643: \(NOT "simple-injective" on the left\) <=== \(NOT
+    "mininjective" on the left\).'
   reason_right: 'Logic (rings) 575: \( "simple-injective" on the right\) <=== \(NOT
     "nonzero socle" on the right\).'
+  ring: RING_000044
+PROP_000108:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36279
+  has_on_left: false
+  has_on_right: null
+  property: PROP_000108
+  reason_left: 'Logic (rings) 159: \(NOT "FI-injective" on the left\) <=== \(NOT "simple-injective"
+    on the left\).'
+  reason_right: null
   ring: RING_000044
 PROP_000111:
   citation_left: []
@@ -1648,4 +1671,16 @@ PROP_000177:
     on the right\).'
   reason_right: 'Logic (rings) 552: \(NOT "semi-Artinian" on the right\) <=== \(NOT
     "essential socle" on the right\).'
+  ring: RING_000044
+PROP_000179:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36280
+  has_on_left: false
+  has_on_right: true
+  property: PROP_000179
+  reason_left: 'Logic (rings) 645: \(NOT "mininjective" on the left\) <=== \(NOT "nonzero
+    socle" on the right\) AND \( "nonzero socle" on the left\).'
+  reason_right: 'Logic (rings) 643: \( "mininjective" on the right\) <=== \( "simple-injective"
+    on the right\).'
   ring: RING_000044

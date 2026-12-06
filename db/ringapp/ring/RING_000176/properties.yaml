@@ -1091,10 +1091,11 @@ PROP_000107:
   citation_left: []
   citation_right: []
   crosstable_pk: 30171
-  has_on_left: null
+  has_on_left: false
   has_on_right: true
   property: PROP_000107
-  reason_left: null
+  reason_left: 'Logic (rings) 643: \(NOT "simple-injective" on the left\) <=== \(NOT
+    "mininjective" on the left\).'
   reason_right: 'Logic (rings) 575: \( "simple-injective" on the right\) <=== \(NOT
     "nonzero socle" on the right\).'
   ring: RING_000176
@@ -1725,4 +1726,16 @@ PROP_000177:
     "T-nilpotent radical" on the right\).'
   reason_right: 'Logic (rings) 552: \(NOT "semi-Artinian" on the right\) <=== \(NOT
     "essential socle" on the right\).'
+  ring: RING_000176
+PROP_000179:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36393
+  has_on_left: false
+  has_on_right: true
+  property: PROP_000179
+  reason_left: 'Logic (rings) 645: \(NOT "mininjective" on the left\) <=== \(NOT "nonzero
+    socle" on the right\) AND \( "nonzero socle" on the left\).'
+  reason_right: 'Logic (rings) 643: \( "mininjective" on the right\) <=== \( "simple-injective"
+    on the right\).'
   ring: RING_000176

@@ -1581,3 +1581,15 @@ PROP_000177:
   reason_left: Quotient by socle is a field
   reason_right: Quotient by socle is a field
   ring: RING_000070
+PROP_000179:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36306
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000179
+  reason_left: 'Logic (rings) 644: \( "mininjective" on the left\) <=== \( "principally
+    injective" on the left\).'
+  reason_right: 'Logic (rings) 644: \( "mininjective" on the right\) <=== \( "principally
+    injective" on the right\).'
+  ring: RING_000070

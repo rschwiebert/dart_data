@@ -948,6 +948,18 @@ PROP_000095:
   reason_right: 'Logic 264: Noetherian on the right and principally injective on the
     right ===> Artinian on the left and right'
   ring: RING_000121
+PROP_000096:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36353
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000096
+  reason_left: 'Logic (rings) 641: \(NOT "quasi-duo" on the left\) <=== \(NOT "division
+    ring" \) AND \( "primitive" on the left\).'
+  reason_right: 'Logic (rings) 641: \(NOT "quasi-duo" on the right\) <=== \(NOT "division
+    ring" \) AND \( "primitive" on the right\).'
+  ring: RING_000121
 PROP_000097:
   citation_left: []
   citation_right: []
@@ -1602,4 +1614,16 @@ PROP_000178:
     \).'
   reason_right: 'Logic (rings) 580: \( "subdirectly irreducible" \) <=== \( "simple"
     \).'
+  ring: RING_000121
+PROP_000179:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36354
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000179
+  reason_left: 'Logic (rings) 643: \( "mininjective" on the left\) <=== \( "simple-injective"
+    on the left\).'
+  reason_right: 'Logic (rings) 643: \( "mininjective" on the right\) <=== \( "simple-injective"
+    on the right\).'
   ring: RING_000121
