@@ -1,5 +1,6 @@
-citation: []
-description: $R=M_2($<a href="rings/ring/54">$R_{54}$</a>$)$
+citation:
+- CITE_000767
+description: $R=M_2($<a href="/rings/ring/54">$R_{54}$</a>$)$
 is_commutative: false
 keywords:
 - KWD_000005
