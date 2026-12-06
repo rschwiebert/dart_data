@@ -1171,3 +1171,8 @@ RINGRELATION_000241:
   note: ''
   relation_type: MATRIX_RING_OF
   second: RING_000110
+RINGRELATION_000242:
+  first: RING_000040
+  note: ''
+  relation_type: MATRIX_RING_OF
+  second: RING_000054

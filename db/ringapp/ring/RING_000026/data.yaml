@@ -1,6 +1,6 @@
 citation:
 - CITE_000766
-description: $R=M_2(R_{110})$
+description: $R=M_2($<a href="/rings/ring/110">$R_{110}$</a>$)$
 is_commutative: false
 keywords:
 - KWD_000015

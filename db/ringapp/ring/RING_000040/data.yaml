@@ -1,8 +1,11 @@
 citation: []
-description: ''
-is_commutative: null
-keywords: []
+description: $R=M_2($<a href="rings/ring/54">$R_{54}$</a>$)$
+is_commutative: false
+keywords:
+- KWD_000005
+- KWD_000015
+- KWD_000009
 krull_dim: null
-name: recycle
+name: Non-simple-injective matrix ring
 notes: null
 optional_template: ''
