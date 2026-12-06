@@ -4,7 +4,7 @@ description: Let $D=$<a href="/rings/ring/69">$R_{69}$</a> and let $Q$ be the fi
   of fractions of $D$. Set $V=Q/D$. The ring is the trivial extension $T(D, V)$
 is_commutative: true
 keywords:
-- KWD_000012
+- KWD_000005
 - KWD_000009
 krull_dim: '2'
 name: Clark's uniserial ring

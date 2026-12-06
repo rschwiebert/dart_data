@@ -1166,3 +1166,13 @@ RINGRELATION_000240:
   note: Specifically, $R_{222}/J(R)\cong R_{209}$
   relation_type: IMAGE_OF
   second: RING_000222
+RINGRELATION_000241:
+  first: RING_000026
+  note: ''
+  relation_type: MATRIX_RING_OF
+  second: RING_000110
+RINGRELATION_000242:
+  first: RING_000040
+  note: ''
+  relation_type: MATRIX_RING_OF
+  second: RING_000054

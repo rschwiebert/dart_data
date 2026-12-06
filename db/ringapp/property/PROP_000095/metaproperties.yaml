@@ -1,3 +1,21 @@
+METAPROP_000001:
+  citation: []
+  commutative_only: false
+  crosstable_pk: 1124
+  example: null
+  has_metaproperty: false
+  metaproperty: METAPROP_000001
+  property: PROP_000095
+  relation: 241
+METAPROP_000002:
+  citation: []
+  commutative_only: false
+  crosstable_pk: 1122
+  example: null
+  has_metaproperty: false
+  metaproperty: METAPROP_000002
+  property: PROP_000095
+  relation: 241
 METAPROP_000003:
   citation: []
   commutative_only: false
