@@ -1,0 +1,9 @@
+active: true
+citation:
+- CITE_000759
+concs: ring_deduced("has",1,99)
+hyps: ring_deduced("has",0,24) AND ring_deduced("has",1,179)
+readable: ring is semilocal AND ring is mininjective on the left and right ===> ring
+  is finitely generated socle on the left and right
+symmetric: true
+variety: 0

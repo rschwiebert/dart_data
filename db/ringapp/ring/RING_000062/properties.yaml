@@ -1013,6 +1013,18 @@ PROP_000094:
   reason_left: 'Logic 2: commutative ===> Ore ring on the left and right'
   reason_right: 'Logic 2: commutative ===> Ore ring on the left and right'
   ring: RING_000062
+PROP_000095:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36299
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000095
+  reason_left: 'Logic (rings) 644: \(NOT "principally injective" on the left\) <===
+    \(NOT "mininjective" on the left\).'
+  reason_right: 'Logic (rings) 644: \(NOT "principally injective" on the right\) <===
+    \(NOT "mininjective" on the right\).'
+  ring: RING_000062
 PROP_000096:
   citation_left: []
   citation_right: []
@@ -1876,4 +1888,16 @@ PROP_000177:
     on the right\).'
   reason_right: 'Logic (rings) 551: \( "semi-Artinian" on the right\) <=== \( "perfect"
     on the left\).'
+  ring: RING_000062
+PROP_000179:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36300
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000179
+  reason_left: 'Logic (rings) logical AND: ring_deduced("lacks",2,Y) <=== \( "anti-automorphic"
+    \) AND ring_deduced("lacks",1,Y).'
+  reason_right: 'Logic (rings) logical AND: ring_deduced("lacks",3,Y) <=== \( "anti-automorphic"
+    \) AND ring_deduced("lacks",1,Y).'
   ring: RING_000062

@@ -11,7 +11,7 @@ subgraph cluster_01 {
     "left and right" -> "all these " [color=blue shape=rectangle]
 }
 
-    label=<All ring properties<br/>(© Database of Ring Theory; Last updated 2026-11-15)>
+    label=<All ring properties<br/>(© Database of Ring Theory; Last updated 2026-12-05)>
     URL="https://ringtheory.herokuapp.com/";
     labelloc=top;
 
@@ -110,6 +110,8 @@ subgraph cluster_01 {
 	"semi free ideal ring" -> semihereditary [color=black]
 	"stably finite" -> "Dedekind finite" [color=black]
 	"FI-injective" -> "principally injective" [color=green]
+	"principally injective" -> "mininjective" [color=green]
+	"simple-injective" -> "mininjective" [color=green]
 	"pseudo-Frobenius" -> "finitely pseudo-Frobenius" [color=green]
 	exchange -> potent [color=black]
 	semisimple -> Frobenius [color=black]

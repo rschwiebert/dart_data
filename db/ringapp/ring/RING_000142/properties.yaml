@@ -1621,3 +1621,15 @@ PROP_000178:
   reason_left: null
   reason_right: null
   ring: RING_000142
+PROP_000179:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36373
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000179
+  reason_left: 'Logic (rings) 644: \( "mininjective" on the left\) <=== \( "principally
+    injective" on the left\).'
+  reason_right: 'Logic (rings) 644: \( "mininjective" on the right\) <=== \( "principally
+    injective" on the right\).'
+  ring: RING_000142

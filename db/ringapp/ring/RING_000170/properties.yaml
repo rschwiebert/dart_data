@@ -1822,3 +1822,15 @@ PROP_000178:
   reason_left: The socle is the sum of two distinct minimal (two-sided) ideals
   reason_right: symmetry with left side
   ring: RING_000170
+PROP_000179:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36390
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000179
+  reason_left: 'Logic (rings) 643: \( "mininjective" on the left\) <=== \( "simple-injective"
+    on the left\).'
+  reason_right: 'Logic (rings) 643: \( "mininjective" on the right\) <=== \( "simple-injective"
+    on the right\).'
+  ring: RING_000170

@@ -955,6 +955,18 @@ PROP_000095:
   reason_left: Symmetry, since isomorphic to its opposite ring
   reason_right: $l.ann(r.ann(b))=R\neq Rb$
   ring: RING_000112
+PROP_000096:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36344
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000096
+  reason_left: 'Logic (rings) 642: \(NOT "quasi-duo" on the left\) <=== \(NOT "reduced"
+    \) AND \( "semiprimitive" \).'
+  reason_right: 'Logic (rings) 642: \(NOT "quasi-duo" on the right\) <=== \(NOT "reduced"
+    \) AND \( "semiprimitive" \).'
+  ring: RING_000112
 PROP_000097:
   citation_left: []
   citation_right: []
@@ -1753,4 +1765,16 @@ PROP_000178:
   property: PROP_000178
   reason_left: null
   reason_right: symmetry with left side
+  ring: RING_000112
+PROP_000179:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36345
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000179
+  reason_left: 'Logic (rings) 643: \( "mininjective" on the left\) <=== \( "simple-injective"
+    on the left\).'
+  reason_right: 'Logic (rings) 643: \( "mininjective" on the right\) <=== \( "simple-injective"
+    on the right\).'
   ring: RING_000112

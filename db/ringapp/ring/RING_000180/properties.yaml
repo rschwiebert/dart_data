@@ -1647,3 +1647,15 @@ PROP_000178:
   reason_right: 'Logic (rings) 580: \( "subdirectly irreducible" \) <=== \( "simple"
     \).'
   ring: RING_000180
+PROP_000179:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36397
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000179
+  reason_left: 'Logic (rings) 643: \( "mininjective" on the left\) <=== \( "simple-injective"
+    on the left\).'
+  reason_right: 'Logic (rings) 643: \( "mininjective" on the right\) <=== \( "simple-injective"
+    on the right\).'
+  ring: RING_000180

@@ -1206,3 +1206,15 @@ PROP_000177:
   reason_right: 'Logic (rings) commutativity: ring_deduced("lacks",3,Y) <=== \( "commutative"
     \) AND ring_deduced("lacks",2,Y).'
   ring: RING_000127
+PROP_000179:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36358
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000179
+  reason_left: 'Logic (rings) 643: \( "mininjective" on the left\) <=== \( "simple-injective"
+    on the left\).'
+  reason_right: 'Logic (rings) 643: \( "mininjective" on the right\) <=== \( "simple-injective"
+    on the right\).'
+  ring: RING_000127
