@@ -68,6 +68,18 @@ PROP_000006:
   reason_right: 'Logic (rings) 35: \(NOT "semiprimitive" \) <=== \(NOT "von Neumann
     regular" \) AND \( "top regular" \).'
   ring: RING_000026
+PROP_000007:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36696
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000007
+  reason_left: 'Logic (rings) 62: \(NOT "Baer" \) <=== \(NOT "Rickart" on the left
+    and right\).'
+  reason_right: 'Logic (rings) 62: \(NOT "Baer" \) <=== \(NOT "Rickart" on the left
+    and right\).'
+  ring: RING_000026
 PROP_000008:
   citation_left: []
   citation_right: []
@@ -624,22 +636,24 @@ PROP_000063:
   citation_right: []
   crosstable_pk: 36438
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000063
   reason_left: 'relationlogic.dl: ring=26 has property=63 on the left because it is
     MATRIX_RING_OF ring=110 which has property=63'
-  reason_right: null
+  reason_right: 'relationlogic.dl: ring=26 lacks property=63 on the right because
+    ring=110 lacks property=63 on the right and is MORITA_EQ_TO ring=26'
   ring: RING_000026
 PROP_000064:
   citation_left: []
   citation_right: []
   crosstable_pk: 36439
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000064
   reason_left: 'relationlogic.dl: ring=26 has property=64 on the left because it is
     MATRIX_RING_OF ring=110 which has property=64'
-  reason_right: null
+  reason_right: 'relationlogic.dl: ring=26 lacks property=64 on the right because
+    ring=110 lacks property=64 on the right and is MORITA_EQ_TO ring=26'
   ring: RING_000026
 PROP_000065:
   citation_left: []
@@ -658,22 +672,24 @@ PROP_000066:
   citation_right: []
   crosstable_pk: 36530
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000066
   reason_left: 'Logic (rings) 49: \( "principal ideal ring" on the left\) <=== \(
     "Bezout" on the left\) AND \( "Noetherian" on the left\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 49: \(NOT "principal ideal ring" on the right\) <===
+    \(NOT "Noetherian" on the right\).'
   ring: RING_000026
 PROP_000067:
   citation_left: []
   citation_right: []
   crosstable_pk: 36440
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000067
   reason_left: 'relationlogic.dl: ring=26 has property=67 on the left because it is
     MATRIX_RING_OF ring=110 which has property=67'
-  reason_right: null
+  reason_right: 'Logic (rings) 221: \(NOT "Bezout" on the right\) <=== \(NOT "principal
+    ideal ring" on the right\) AND \( "ACC principal" on the right\).'
   ring: RING_000026
 PROP_000068:
   citation_left: []
@@ -698,6 +714,53 @@ PROP_000069:
     \).'
   reason_right: 'Logic (rings) 273: \(NOT "Ore domain" on the right\) <=== \(NOT "domain"
     \).'
+  ring: RING_000026
+PROP_000070:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36685
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000070
+  reason_left: 'relationlogic.dl: ring=26 lacks property=70 on the left because ring=110
+    lacks property=70 on the left and is MORITA_EQ_TO ring=26'
+  reason_right: 'relationlogic.dl: ring=26 lacks property=70 on the right because
+    ring=110 lacks property=70 on the right and is MORITA_EQ_TO ring=26'
+  ring: RING_000026
+PROP_000071:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36686
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000071
+  reason_left: 'relationlogic.dl: ring=26 lacks property=71 on the left because ring=110
+    lacks property=71 on the left and is MORITA_EQ_TO ring=26'
+  reason_right: 'relationlogic.dl: ring=26 lacks property=71 on the right because
+    ring=110 lacks property=71 on the right and is MORITA_EQ_TO ring=26'
+  ring: RING_000026
+PROP_000072:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36705
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000072
+  reason_left: 'Logic (rings) 61: \(NOT "Rickart" on the left\) <=== \(NOT "nonsingular"
+    on the left\).'
+  reason_right: 'Logic (rings) 621: \(NOT "Rickart" on the right\) <=== \(NOT "Baer"
+    \) AND \( "orthogonally finite" \).'
+  ring: RING_000026
+PROP_000073:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36687
+  has_on_left: false
+  has_on_right: null
+  property: PROP_000073
+  reason_left: 'relationlogic.dl: ring=26 lacks property=73 on the left because ring=110
+    lacks property=73 on the left and is MORITA_EQ_TO ring=26'
+  reason_right: null
   ring: RING_000026
 PROP_000074:
   citation_left: []
@@ -817,33 +880,36 @@ PROP_000085:
   citation_right: []
   crosstable_pk: 36443
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000085
   reason_left: 'relationlogic.dl: ring=26 has property=85 on the left because it is
     MATRIX_RING_OF ring=110 which has property=85'
-  reason_right: null
+  reason_right: 'relationlogic.dl: ring=26 lacks property=85 on the right because
+    ring=110 lacks property=85 on the right and is MORITA_EQ_TO ring=26'
   ring: RING_000026
 PROP_000086:
   citation_left: []
   citation_right: []
   crosstable_pk: 36532
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000086
   reason_left: 'Logic (rings) 10: \( "Goldie" on the left\) <=== \( "Noetherian" on
     the left\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 116: \(NOT "Goldie" on the right\) <=== \(NOT "finite
+    uniform dimension" on the right\).'
   ring: RING_000026
 PROP_000087:
   citation_left: []
   citation_right: []
   crosstable_pk: 36444
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000087
   reason_left: 'relationlogic.dl: ring=26 has property=87 on the left because it is
     MATRIX_RING_OF ring=110 which has property=87'
-  reason_right: null
+  reason_right: 'relationlogic.dl: ring=26 lacks property=87 on the right because
+    ring=110 lacks property=87 on the right and is MORITA_EQ_TO ring=26'
   ring: RING_000026
 PROP_000088:
   citation_left: []
@@ -886,11 +952,12 @@ PROP_000091:
   citation_right: []
   crosstable_pk: 36509
   has_on_left: false
-  has_on_right: null
+  has_on_right: false
   property: PROP_000091
   reason_left: 'Logic (rings) 475: \(NOT "dual" on the left\) <=== \(NOT "principally
     injective" on the right\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 475: \(NOT "dual" on the right\) <=== \(NOT "principally
+    injective" on the left\).'
   ring: RING_000026
 PROP_000093:
   citation_left: []
@@ -920,10 +987,11 @@ PROP_000095:
   citation_right:
   - CITE_000766
   crosstable_pk: 36428
-  has_on_left: null
+  has_on_left: false
   has_on_right: false
   property: PROP_000095
-  reason_left: null
+  reason_left: 'Logic (rings) 417: \(NOT "principally injective" on the left\) <===
+    \(NOT "Artinian" on the right\) AND \( "ACC annihilator" on the left\).'
   reason_right: null
   ring: RING_000026
 PROP_000096:
@@ -966,11 +1034,13 @@ PROP_000099:
   citation_right: []
   crosstable_pk: 36538
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000099
   reason_left: 'Logic (rings) 115: \( "finitely generated socle" on the left\) <===
     \( "finite uniform dimension" on the left\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 212: \(NOT "finitely generated socle" on the right\)
+    <=== \(NOT "finitely cogenerated" on the right\) AND \( "essential socle" on the
+    right\).'
   ring: RING_000026
 PROP_000100:
   citation_left: []
@@ -1013,11 +1083,12 @@ PROP_000103:
   citation_right: []
   crosstable_pk: 36541
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000103
   reason_left: 'Logic (rings) 212: \( "finitely cogenerated" on the left\) <=== \(
     "essential socle" on the left\) AND \( "finitely generated socle" on the left\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 278: \(NOT "finitely cogenerated" on the right\) <===
+    \(NOT "finite uniform dimension" on the right\).'
   ring: RING_000026
 PROP_000104:
   citation_left: []
@@ -1122,6 +1193,18 @@ PROP_000116:
   reason_left: 'Logic (rings) 635: \(NOT "regular" \) <=== \(NOT "normal" \).'
   reason_right: 'Logic (rings) 635: \(NOT "regular" \) <=== \(NOT "normal" \).'
   ring: RING_000026
+PROP_000117:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36697
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000117
+  reason_left: 'Logic (rings) 352: \(NOT "Cohen-Macaulay" \) <=== \(NOT "Noetherian"
+    on the left and right\).'
+  reason_right: 'Logic (rings) 352: \(NOT "Cohen-Macaulay" \) <=== \(NOT "Noetherian"
+    on the left and right\).'
+  ring: RING_000026
 PROP_000118:
   citation_left: []
   citation_right: []
@@ -1155,6 +1238,18 @@ PROP_000120:
     \).'
   reason_right: 'Logic (rings) 466: \(NOT "analytically unramified" \) <=== \(NOT
     "local" \).'
+  ring: RING_000026
+PROP_000121:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36698
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000121
+  reason_left: 'Logic (rings) 308: \(NOT "Gorenstein" \) <=== \(NOT "Cohen-Macaulay"
+    \).'
+  reason_right: 'Logic (rings) 308: \(NOT "Gorenstein" \) <=== \(NOT "Cohen-Macaulay"
+    \).'
   ring: RING_000026
 PROP_000122:
   citation_left: []
@@ -1234,6 +1329,42 @@ PROP_000130:
   reason_right: 'Logic (rings) 285: \(NOT "Krull domain" \) <=== \(NOT "normal domain"
     \).'
   ring: RING_000026
+PROP_000133:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36699
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000133
+  reason_left: 'Logic (rings) 465: \(NOT "Grothendieck" \) <=== \(NOT "Noetherian"
+    on the left and right\).'
+  reason_right: 'Logic (rings) 465: \(NOT "Grothendieck" \) <=== \(NOT "Noetherian"
+    on the left and right\).'
+  ring: RING_000026
+PROP_000135:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36700
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000135
+  reason_left: 'Logic (rings) 356: \(NOT "quasi-excellent" \) <=== \(NOT "Grothendieck"
+    \).'
+  reason_right: 'Logic (rings) 356: \(NOT "quasi-excellent" \) <=== \(NOT "Grothendieck"
+    \).'
+  ring: RING_000026
+PROP_000136:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36701
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000136
+  reason_left: 'Logic (rings) 357: \(NOT "excellent" \) <=== \(NOT "quasi-excellent"
+    \).'
+  reason_right: 'Logic (rings) 357: \(NOT "excellent" \) <=== \(NOT "quasi-excellent"
+    \).'
+  ring: RING_000026
 PROP_000137:
   citation_left: []
   citation_right: []
@@ -1253,6 +1384,18 @@ PROP_000138:
   property: PROP_000138
   reason_left: 'Logic (rings) 350: \(NOT "N-2" \) <=== \(NOT "N-1" \).'
   reason_right: 'Logic (rings) 350: \(NOT "N-2" \) <=== \(NOT "N-1" \).'
+  ring: RING_000026
+PROP_000140:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36702
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000140
+  reason_left: 'Logic (rings) 348: \(NOT "Nagata" \) <=== \(NOT "Noetherian" on the
+    left and right\).'
+  reason_right: 'Logic (rings) 348: \(NOT "Nagata" \) <=== \(NOT "Noetherian" on the
+    left and right\).'
   ring: RING_000026
 PROP_000143:
   citation_left: []
@@ -1445,6 +1588,28 @@ PROP_000161:
   reason_right: 'Logic (rings) 495: \(NOT "complete discrete valuation ring" \) <===
     \(NOT "discrete valuation ring" \).'
   ring: RING_000026
+PROP_000162:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36703
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000162
+  reason_left: 'Logic (rings) ?: \(NOT "anti-automorphic" \) <=== +disconnected0().'
+  reason_right: 'Logic (rings) ?: \(NOT "anti-automorphic" \) <=== +disconnected0().'
+  ring: RING_000026
+PROP_000163:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 36704
+  has_on_left: false
+  has_on_right: false
+  property: PROP_000163
+  reason_left: 'Logic (rings) 496: \(NOT "involutive" \) <=== \(NOT "anti-automorphic"
+    \).'
+  reason_right: 'Logic (rings) 496: \(NOT "involutive" \) <=== \(NOT "anti-automorphic"
+    \).'
+  ring: RING_000026
 PROP_000164:
   citation_left: []
   citation_right: []
@@ -1520,11 +1685,12 @@ PROP_000170:
   citation_right: []
   crosstable_pk: 36544
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000170
   reason_left: 'Logic (rings) 519: \( "linearly compact" on the left\) <=== \( "Artinian"
     on the left\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 520: \(NOT "linearly compact" on the right\) <=== \(NOT
+    "finite uniform dimension" on the right\).'
   ring: RING_000026
 PROP_000171:
   citation_left: []
@@ -1611,10 +1777,11 @@ PROP_000179:
   citation_left: []
   citation_right: []
   crosstable_pk: 36447
-  has_on_left: null
+  has_on_left: false
   has_on_right: true
   property: PROP_000179
-  reason_left: null
+  reason_left: 'relationlogic.dl: ring=26 lacks property=179 on the left because ring=110
+    lacks property=179 on the left and is MORITA_EQ_TO ring=26'
   reason_right: 'relationlogic.dl: ring=26 has property=179 on the right because it
     is MATRIX_RING_OF ring=110 which has property=179'
   ring: RING_000026
