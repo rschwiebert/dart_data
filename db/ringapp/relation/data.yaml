@@ -1176,3 +1176,73 @@ RINGRELATION_000242:
   note: ''
   relation_type: MATRIX_RING_OF
   second: RING_000054
+RINGRELATION_000344:
+  first: RING_000026
+  note: relationlogic.dl
+  relation_type: MORITA_EQ_TO
+  second: RING_000110
+RINGRELATION_000371:
+  first: RING_000035
+  note: relationlogic.dl
+  relation_type: SUBRING_OF
+  second: RING_000015
+RINGRELATION_000395:
+  first: RING_000040
+  note: relationlogic.dl
+  relation_type: MORITA_EQ_TO
+  second: RING_000054
+RINGRELATION_000436:
+  first: RING_000062
+  note: relationlogic.dl
+  relation_type: SUBRING_OF
+  second: RING_000015
+RINGRELATION_000648:
+  first: RING_000002
+  note: relationlogic.dl
+  relation_type: MORITA_EQ_TO
+  second: RING_000012
+RINGRELATION_000649:
+  first: RING_000054
+  note: relationlogic.dl
+  relation_type: MORITA_EQ_TO
+  second: RING_000040
+RINGRELATION_000650:
+  first: RING_000110
+  note: relationlogic.dl
+  relation_type: MORITA_EQ_TO
+  second: RING_000026
+RINGRELATION_000651:
+  first: RING_000169
+  note: relationlogic.dl
+  relation_type: MORITA_EQ_TO
+  second: RING_000204
+RINGRELATION_000652:
+  first: RING_000172
+  note: relationlogic.dl
+  relation_type: MORITA_EQ_TO
+  second: RING_000171
+RINGRELATION_000653:
+  first: RING_000186
+  note: relationlogic.dl
+  relation_type: MORITA_EQ_TO
+  second: RING_000187
+RINGRELATION_000654:
+  first: RING_000190
+  note: relationlogic.dl
+  relation_type: MORITA_EQ_TO
+  second: RING_000191
+RINGRELATION_000655:
+  first: RING_000196
+  note: relationlogic.dl
+  relation_type: MORITA_EQ_TO
+  second: RING_000197
+RINGRELATION_000656:
+  first: RING_000198
+  note: relationlogic.dl
+  relation_type: MORITA_EQ_TO
+  second: RING_000199
+RINGRELATION_000657:
+  first: RING_000202
+  note: relationlogic.dl
+  relation_type: MORITA_EQ_TO
+  second: RING_000203
