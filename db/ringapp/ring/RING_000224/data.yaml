@@ -3,7 +3,7 @@ citation:
 description: Let $T=$<a href="/rings/ring/125">$R_{125}$</a> and let $D$ be its division
   ring of fractions.  The required ring $R$ is the restricted direct product using
   $T$ and $D$, meaning the subring of $\prod_{i=0}^\infty D$ of tuples for which only
-  finitely many positions are in $D$ an the rest lie in $T$.
+  finitely many positions are in $D$ and the rest lie in $T$.
 is_commutative: false
 keywords:
 - KWD_000011

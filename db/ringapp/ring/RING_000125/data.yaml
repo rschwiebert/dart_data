@@ -1,5 +1,5 @@
 citation: []
-description: $R=\mathbb Q\langle x_1,\partial_1, x_2\partial_2\rangle/I$ where $I$
+description: $R=\mathbb Q\langle x_1,\partial_1, x_2,\partial_2\rangle/I$ where $I$
   includes the relations $\partial_1x_1=x_1\partial_1+1,\partial_2x_2=x_2\partial_2+1$
   and $x_ix_j=x_jx_i$ and $\partial_i\partial_j=\partial_j\partial_i$ for all $i,j$,
   and $x_i\partial_j=\partial_jx_i$ for $i\neq j$
