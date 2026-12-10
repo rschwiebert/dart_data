@@ -1,0 +1,4 @@
+description: Given a pair of rings $R\subseteq T$ (sharing identity) the restricted
+  direct product is the subring of $\prod_{i=1}^\infty T$ of tuples for which only
+  finitely many are in $T$ and the rest are in $R$.
+name: restricted direct product

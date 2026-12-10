@@ -1246,3 +1246,23 @@ RINGRELATION_000657:
   note: relationlogic.dl
   relation_type: MORITA_EQ_TO
   second: RING_000203
+RINGRELATION_000658:
+  first: RING_000066
+  note: ''
+  relation_type: IMAGE_OF
+  second: RING_000125
+RINGRELATION_000659:
+  first: RING_000066
+  note: ''
+  relation_type: SUBRING_OF
+  second: RING_000125
+RINGRELATION_000660:
+  first: RING_000125
+  note: ''
+  relation_type: SUBRING_OF
+  second: RING_000224
+RINGRELATION_000661:
+  first: RING_000177
+  note: ''
+  relation_type: SUBRING_OF
+  second: RING_000224
