@@ -5,9 +5,10 @@ PROP_000001:
   has_on_left: false
   has_on_right: false
   property: PROP_000001
-  reason_left: 'relationlogic.dl: ring=125 lacks property=1 because ring=66 lacks
-    property=1 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 173: \(NOT "commutative" \) <=== \(NOT "von Neumann
+    regular" \) AND \( "fully semiprime" \).'
+  reason_right: 'Logic (rings) 173: \(NOT "commutative" \) <=== \(NOT "von Neumann
+    regular" \) AND \( "fully semiprime" \).'
   ring: RING_000125
 PROP_000002:
   citation_left: []
@@ -16,9 +17,10 @@ PROP_000002:
   has_on_left: false
   has_on_right: false
   property: PROP_000002
-  reason_left: 'relationlogic.dl: ring=125 lacks property=2 because ring=66 lacks
-    property=2 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 14: \(NOT "division ring" \) <=== \(NOT "simple Artinian"
+    \).'
+  reason_right: 'Logic (rings) 14: \(NOT "division ring" \) <=== \(NOT "simple Artinian"
+    \).'
   ring: RING_000125
 PROP_000003:
   citation_left: []
@@ -49,9 +51,10 @@ PROP_000005:
   has_on_left: false
   has_on_right: false
   property: PROP_000005
-  reason_left: 'relationlogic.dl: ring=125 lacks property=5 because ring=66 lacks
-    property=5 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 272: \(NOT "semisimple" \) <=== \(NOT "hereditary" on
+    the left\).'
+  reason_right: 'Logic (rings) 272: \(NOT "semisimple" \) <=== \(NOT "hereditary"
+    on the left\).'
   ring: RING_000125
 PROP_000006:
   citation_left: []
@@ -110,8 +113,8 @@ PROP_000011:
   has_on_left: true
   has_on_right: true
   property: PROP_000011
-  reason_left: 'Logic (rings) 29: \( "semiprime" \) <=== \( "prime" \).'
-  reason_right: 'Logic (rings) 29: \( "semiprime" \) <=== \( "prime" \).'
+  reason_left: 'Logic (rings) 261: \( "semiprime" \) <=== \( "semiprimitive" \).'
+  reason_right: 'Logic (rings) 261: \( "semiprime" \) <=== \( "semiprimitive" \).'
   ring: RING_000125
 PROP_000012:
   citation_left: []
@@ -120,10 +123,10 @@ PROP_000012:
   has_on_left: false
   has_on_right: false
   property: PROP_000012
-  reason_left: 'Logic (rings) 170: \(NOT "strongly regular" \) <=== \(NOT "von Neumann
-    regular" \).'
-  reason_right: 'Logic (rings) 170: \(NOT "strongly regular" \) <=== \(NOT "von Neumann
-    regular" \).'
+  reason_left: 'Logic (rings) 38: \(NOT "strongly regular" \) <=== \(NOT "unit regular"
+    \).'
+  reason_right: 'Logic (rings) 38: \(NOT "strongly regular" \) <=== \(NOT "unit regular"
+    \).'
   ring: RING_000125
 PROP_000013:
   citation_left: []
@@ -132,9 +135,10 @@ PROP_000013:
   has_on_left: false
   has_on_right: false
   property: PROP_000013
-  reason_left: 'relationlogic.dl: ring=125 lacks property=13 because ring=66 lacks
-    property=13 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 47: \(NOT "unit regular" \) <=== \(NOT "stable range
+    1" \).'
+  reason_right: 'Logic (rings) 47: \(NOT "unit regular" \) <=== \(NOT "stable range
+    1" \).'
   ring: RING_000125
 PROP_000014:
   citation_left: []
@@ -143,9 +147,10 @@ PROP_000014:
   has_on_left: false
   has_on_right: false
   property: PROP_000014
-  reason_left: 'relationlogic.dl: ring=125 lacks property=14 because ring=66 lacks
-    property=14 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 188: \(NOT "von Neumann regular" \) <=== \(NOT "semisimple"
+    \) AND \( "Noetherian" on the left or right\).'
+  reason_right: 'Logic (rings) 188: \(NOT "von Neumann regular" \) <=== \(NOT "semisimple"
+    \) AND \( "Noetherian" on the left or right\).'
   ring: RING_000125
 PROP_000015:
   citation_left: []
@@ -199,9 +204,9 @@ PROP_000019:
   has_on_left: false
   has_on_right: false
   property: PROP_000019
-  reason_left: 'Logic (rings) 256: \(NOT "quasi-Frobenius" \) <=== \(NOT "Artinian"
+  reason_left: 'Logic (rings) 78: \(NOT "quasi-Frobenius" \) <=== \(NOT "self-injective"
     on the left\).'
-  reason_right: 'Logic (rings) 256: \(NOT "quasi-Frobenius" \) <=== \(NOT "Artinian"
+  reason_right: 'Logic (rings) 78: \(NOT "quasi-Frobenius" \) <=== \(NOT "self-injective"
     on the left\).'
   ring: RING_000125
 PROP_000020:
@@ -211,10 +216,8 @@ PROP_000020:
   has_on_left: false
   has_on_right: false
   property: PROP_000020
-  reason_left: 'Logic (rings) 94: \(NOT "semiprimary" \) <=== \(NOT "perfect" on the
-    left and right\).'
-  reason_right: 'Logic (rings) 94: \(NOT "semiprimary" \) <=== \(NOT "perfect" on
-    the left and right\).'
+  reason_left: 'Logic (rings) 93: \(NOT "semiprimary" \) <=== \(NOT "semilocal" \).'
+  reason_right: 'Logic (rings) 93: \(NOT "semiprimary" \) <=== \(NOT "semilocal" \).'
   ring: RING_000125
 PROP_000021:
   citation_left: []
@@ -247,9 +250,10 @@ PROP_000023:
   has_on_left: false
   has_on_right: false
   property: PROP_000023
-  reason_left: 'relationlogic.dl: ring=125 lacks property=23 because ring=66 lacks
-    property=23 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 95: \(NOT "local" \) <=== \(NOT "top simple Artinian"
+    \).'
+  reason_right: 'Logic (rings) 95: \(NOT "local" \) <=== \(NOT "top simple Artinian"
+    \).'
   ring: RING_000125
 PROP_000024:
   citation_left: []
@@ -258,10 +262,10 @@ PROP_000024:
   has_on_left: false
   has_on_right: false
   property: PROP_000024
-  reason_left: 'Logic (rings) 189: \(NOT "semilocal" \) <=== \(NOT "semisimple" \)
-    AND \( "semiprimitive" \).'
-  reason_right: 'Logic (rings) 189: \(NOT "semilocal" \) <=== \(NOT "semisimple" \)
-    AND \( "semiprimitive" \).'
+  reason_left: 'Logic (rings) 99: \(NOT "semilocal" \) <=== \(NOT "stable range 1"
+    \).'
+  reason_right: 'Logic (rings) 99: \(NOT "semilocal" \) <=== \(NOT "stable range 1"
+    \).'
   ring: RING_000125
 PROP_000025:
   citation_left: []
@@ -270,8 +274,9 @@ PROP_000025:
   has_on_left: false
   has_on_right: false
   property: PROP_000025
-  reason_left: 'Logic (rings) 101: \(NOT "semiperfect" \) <=== \(NOT "clean" \).'
-  reason_right: 'Logic (rings) 101: \(NOT "semiperfect" \) <=== \(NOT "clean" \).'
+  reason_left: 'Logic (rings) 103: \(NOT "semiperfect" \) <=== \(NOT "semilocal" \).'
+  reason_right: 'Logic (rings) 103: \(NOT "semiperfect" \) <=== \(NOT "semilocal"
+    \).'
   ring: RING_000125
 PROP_000026:
   citation_left: []
@@ -321,10 +326,10 @@ PROP_000030:
   has_on_left: false
   has_on_right: false
   property: PROP_000030
-  reason_left: 'Logic (rings) 207: \(NOT "top simple Artinian" \) <=== \(NOT "simple
-    Artinian" \) AND \( "semiprimitive" \).'
-  reason_right: 'Logic (rings) 207: \(NOT "top simple Artinian" \) <=== \(NOT "simple
-    Artinian" \) AND \( "semiprimitive" \).'
+  reason_left: 'Logic (rings) 262: \(NOT "top simple Artinian" \) <=== \(NOT "semilocal"
+    \).'
+  reason_right: 'Logic (rings) 262: \(NOT "top simple Artinian" \) <=== \(NOT "semilocal"
+    \).'
   ring: RING_000125
 PROP_000031:
   citation_left: []
@@ -459,9 +464,10 @@ PROP_000043:
   has_on_left: false
   has_on_right: false
   property: PROP_000043
-  reason_left: 'relationlogic.dl: ring=125 lacks property=43 because ring=66 lacks
-    property=43 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 167: \(NOT "finite" \) <=== \(NOT "commutative" \) AND
+    \( "domain" \).'
+  reason_right: 'Logic (rings) 167: \(NOT "finite" \) <=== \(NOT "commutative" \)
+    AND \( "domain" \).'
   ring: RING_000125
 PROP_000044:
   citation_left: []
@@ -480,9 +486,10 @@ PROP_000045:
   has_on_left: false
   has_on_right: false
   property: PROP_000045
-  reason_left: 'relationlogic.dl: ring=125 lacks property=45 because ring=66 lacks
-    property=45 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 123: \(NOT "strongly $\pi$-regular" \) <=== \(NOT "stable
+    range 1" \).'
+  reason_right: 'Logic (rings) 123: \(NOT "strongly $\pi$-regular" \) <=== \(NOT "stable
+    range 1" \).'
   ring: RING_000125
 PROP_000046:
   citation_left: []
@@ -491,9 +498,10 @@ PROP_000046:
   has_on_left: false
   has_on_right: false
   property: PROP_000046
-  reason_left: 'relationlogic.dl: ring=125 lacks property=46 because ring=66 lacks
-    property=46 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 241: \(NOT "$\pi$-regular" \) <=== \(NOT "Artinian"
+    on the left\) AND \( "Noetherian" on the left\).'
+  reason_right: 'Logic (rings) 241: \(NOT "$\pi$-regular" \) <=== \(NOT "Artinian"
+    on the left\) AND \( "Noetherian" on the left\).'
   ring: RING_000125
 PROP_000047:
   citation_left: []
@@ -502,9 +510,10 @@ PROP_000047:
   has_on_left: false
   has_on_right: false
   property: PROP_000047
-  reason_left: 'relationlogic.dl: ring=125 lacks property=47 because ring=66 lacks
-    property=47 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 380: \(NOT "exchange" \) <=== \(NOT "local" \) AND \(
+    "strongly connected" \).'
+  reason_right: 'Logic (rings) 380: \(NOT "exchange" \) <=== \(NOT "local" \) AND
+    \( "strongly connected" \).'
   ring: RING_000125
 PROP_000048:
   citation_left: []
@@ -535,19 +544,20 @@ PROP_000050:
   has_on_left: false
   has_on_right: false
   property: PROP_000050
-  reason_left: 'Logic (rings) 131: \(NOT "semiregular" \) <=== \(NOT "exchange" \).'
-  reason_right: 'Logic (rings) 131: \(NOT "semiregular" \) <=== \(NOT "exchange" \).'
+  reason_left: 'Logic (rings) 132: \(NOT "semiregular" \) <=== \(NOT "top regular"
+    \).'
+  reason_right: 'Logic (rings) 132: \(NOT "semiregular" \) <=== \(NOT "top regular"
+    \).'
   ring: RING_000125
 PROP_000051:
   citation_left: []
   citation_right: []
   crosstable_pk: 36732
-  has_on_left: false
-  has_on_right: false
+  has_on_left: null
+  has_on_right: null
   property: PROP_000051
-  reason_left: 'relationlogic.dl: ring=125 lacks property=51 because ring=66 lacks
-    property=51 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: null
+  reason_right: null
   ring: RING_000125
 PROP_000052:
   citation_left: []
@@ -556,9 +566,8 @@ PROP_000052:
   has_on_left: false
   has_on_right: false
   property: PROP_000052
-  reason_left: 'relationlogic.dl: ring=125 lacks property=52 because ring=66 lacks
-    property=52 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 133: \(NOT "clean" \) <=== \(NOT "weakly clean" \).'
+  reason_right: 'Logic (rings) 133: \(NOT "clean" \) <=== \(NOT "weakly clean" \).'
   ring: RING_000125
 PROP_000053:
   citation_left: []
@@ -579,9 +588,8 @@ PROP_000054:
   has_on_left: false
   has_on_right: false
   property: PROP_000054
-  reason_left: 'relationlogic.dl: ring=125 lacks property=54 because ring=66 lacks
-    property=54 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 301: \(NOT "field" \) <=== \(NOT "commutative" \).'
+  reason_right: 'Logic (rings) 301: \(NOT "field" \) <=== \(NOT "commutative" \).'
   ring: RING_000125
 PROP_000055:
   citation_left: []
@@ -590,9 +598,10 @@ PROP_000055:
   has_on_left: false
   has_on_right: false
   property: PROP_000055
-  reason_left: 'relationlogic.dl: ring=125 lacks property=55 because ring=66 lacks
-    property=55 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 398: \(NOT "algebraically closed field" \) <=== \(NOT
+    "perfect field" \).'
+  reason_right: 'Logic (rings) 398: \(NOT "algebraically closed field" \) <=== \(NOT
+    "perfect field" \).'
   ring: RING_000125
 PROP_000056:
   citation_left: []
@@ -601,9 +610,10 @@ PROP_000056:
   has_on_left: false
   has_on_right: false
   property: PROP_000056
-  reason_left: 'relationlogic.dl: ring=125 lacks property=56 because ring=66 lacks
-    property=56 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 300: \(NOT "Euclidean field" \) <=== \(NOT "Pythagorean
+    field" \).'
+  reason_right: 'Logic (rings) 300: \(NOT "Euclidean field" \) <=== \(NOT "Pythagorean
+    field" \).'
   ring: RING_000125
 PROP_000057:
   citation_left: []
@@ -612,9 +622,10 @@ PROP_000057:
   has_on_left: false
   has_on_right: false
   property: PROP_000057
-  reason_left: 'relationlogic.dl: ring=125 lacks property=57 because ring=66 lacks
-    property=57 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 315: \(NOT "quadratically closed field" \) <=== \(NOT
+    "Pythagorean field" \).'
+  reason_right: 'Logic (rings) 315: \(NOT "quadratically closed field" \) <=== \(NOT
+    "Pythagorean field" \).'
   ring: RING_000125
 PROP_000058:
   citation_left: []
@@ -623,9 +634,10 @@ PROP_000058:
   has_on_left: false
   has_on_right: false
   property: PROP_000058
-  reason_left: 'relationlogic.dl: ring=125 lacks property=58 because ring=66 lacks
-    property=58 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 310: \(NOT "ordered field" \) <=== \(NOT "characteristic
+    0 field" \).'
+  reason_right: 'Logic (rings) 310: \(NOT "ordered field" \) <=== \(NOT "characteristic
+    0 field" \).'
   ring: RING_000125
 PROP_000059:
   citation_left: []
@@ -634,9 +646,10 @@ PROP_000059:
   has_on_left: false
   has_on_right: false
   property: PROP_000059
-  reason_left: 'relationlogic.dl: ring=125 lacks property=59 because ring=66 lacks
-    property=59 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 333: \(NOT "Pythagorean field" \) <=== \(NOT "field"
+    \).'
+  reason_right: 'Logic (rings) 333: \(NOT "Pythagorean field" \) <=== \(NOT "field"
+    \).'
   ring: RING_000125
 PROP_000060:
   citation_left: []
@@ -645,9 +658,10 @@ PROP_000060:
   has_on_left: false
   has_on_right: false
   property: PROP_000060
-  reason_left: 'relationlogic.dl: ring=125 lacks property=60 because ring=66 lacks
-    property=60 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 296: \(NOT "characteristic 0 field" \) <=== \(NOT "perfect
+    field" \).'
+  reason_right: 'Logic (rings) 296: \(NOT "characteristic 0 field" \) <=== \(NOT "perfect
+    field" \).'
   ring: RING_000125
 PROP_000061:
   citation_left: []
@@ -656,9 +670,8 @@ PROP_000061:
   has_on_left: false
   has_on_right: false
   property: PROP_000061
-  reason_left: 'relationlogic.dl: ring=125 lacks property=61 because ring=66 lacks
-    property=61 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 311: \(NOT "perfect field" \) <=== \(NOT "field" \).'
+  reason_right: 'Logic (rings) 311: \(NOT "perfect field" \) <=== \(NOT "field" \).'
   ring: RING_000125
 PROP_000062:
   citation_left: []
@@ -667,9 +680,10 @@ PROP_000062:
   has_on_left: false
   has_on_right: false
   property: PROP_000062
-  reason_left: 'relationlogic.dl: ring=125 lacks property=62 because ring=66 lacks
-    property=62 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 347: \(NOT "Archimedean field" \) <=== \(NOT "ordered
+    field" \).'
+  reason_right: 'Logic (rings) 347: \(NOT "Archimedean field" \) <=== \(NOT "ordered
+    field" \).'
   ring: RING_000125
 PROP_000063:
   citation_left: []
@@ -678,10 +692,10 @@ PROP_000063:
   has_on_left: false
   has_on_right: false
   property: PROP_000063
-  reason_left: 'relationlogic.dl: ring=125 lacks property=63 on the left because ring=66
-    lacks property=63 on the left and is IMAGE_OF ring=125'
-  reason_right: 'relationlogic.dl: ring=125 lacks property=63 on the right because
-    ring=66 lacks property=63 on the right and is IMAGE_OF ring=125'
+  reason_left: 'Logic (rings) 208: \(NOT "Artinian" on the left\) <=== \(NOT "simple
+    Artinian" \) AND \( "simple" \).'
+  reason_right: 'Logic (rings) 208: \(NOT "Artinian" on the right\) <=== \(NOT "simple
+    Artinian" \) AND \( "simple" \).'
   ring: RING_000125
 PROP_000064:
   citation_left: []
@@ -748,10 +762,10 @@ PROP_000069:
   has_on_left: true
   has_on_right: true
   property: PROP_000069
-  reason_left: 'Logic (rings) 56: \( "Ore domain" on the left\) <=== \( "Ore ring"
-    on the left\) AND \( "domain" \).'
-  reason_right: 'Logic (rings) 56: \( "Ore domain" on the right\) <=== \( "Ore ring"
-    on the right\) AND \( "domain" \).'
+  reason_left: 'Logic (rings) 273: \( "Ore domain" on the left\) <=== \( "domain"
+    \) AND \( "finite uniform dimension" on the left\).'
+  reason_right: 'Logic (rings) 273: \( "Ore domain" on the right\) <=== \( "domain"
+    \) AND \( "finite uniform dimension" on the right\).'
   ring: RING_000125
 PROP_000070:
   citation_left: []
@@ -792,10 +806,8 @@ PROP_000073:
   has_on_left: true
   has_on_right: true
   property: PROP_000073
-  reason_left: 'Logic (rings) 61: \( "nonsingular" on the left\) <=== \( "Rickart"
-    on the left\).'
-  reason_right: 'Logic (rings) 61: \( "nonsingular" on the right\) <=== \( "Rickart"
-    on the right\).'
+  reason_left: 'Logic (rings) 487: \( "nonsingular" on the left\) <=== ring_subset_deduced("$\{0\}$",6).'
+  reason_right: 'Logic (rings) 488: \( "nonsingular" on the right\) <=== ring_subset_deduced("$\{0\}$",5).'
   ring: RING_000125
 PROP_000074:
   citation_left: []
@@ -814,10 +826,10 @@ PROP_000076:
   has_on_left: false
   has_on_right: false
   property: PROP_000076
-  reason_left: 'relationlogic.dl: ring=125 lacks property=76 on the left because ring=66
-    lacks property=76 on the left and is IMAGE_OF ring=125'
-  reason_right: 'relationlogic.dl: ring=125 lacks property=76 on the right because
-    ring=66 lacks property=76 on the right and is IMAGE_OF ring=125'
+  reason_left: 'Logic (rings) 414: \(NOT "uniserial ring" on the left\) <=== \(NOT
+    "Bezout" on the left\).'
+  reason_right: 'Logic (rings) 414: \(NOT "uniserial ring" on the right\) <=== \(NOT
+    "Bezout" on the right\).'
   ring: RING_000125
 PROP_000077:
   citation_left: []
@@ -826,10 +838,10 @@ PROP_000077:
   has_on_left: false
   has_on_right: false
   property: PROP_000077
-  reason_left: 'relationlogic.dl: ring=125 lacks property=77 on the left because ring=66
-    lacks property=77 on the left and is IMAGE_OF ring=125'
-  reason_right: 'relationlogic.dl: ring=125 lacks property=77 on the right because
-    ring=66 lacks property=77 on the right and is IMAGE_OF ring=125'
+  reason_left: 'Logic (rings) 615: \(NOT "serial" on the left\) <=== \(NOT "semihereditary"
+    on the left\) AND \( "nonsingular" on the left\).'
+  reason_right: 'Logic (rings) 615: \(NOT "serial" on the right\) <=== \(NOT "semihereditary"
+    on the right\) AND \( "nonsingular" on the right\).'
   ring: RING_000125
 PROP_000078:
   citation_left: []
@@ -838,10 +850,10 @@ PROP_000078:
   has_on_left: false
   has_on_right: false
   property: PROP_000078
-  reason_left: 'Logic (rings) 87: \(NOT "pseudo-Frobenius" on the left\) <=== \(NOT
-    "cogenerator ring" on the left\).'
-  reason_right: 'Logic (rings) 87: \(NOT "pseudo-Frobenius" on the right\) <=== \(NOT
-    "cogenerator ring" on the right\).'
+  reason_left: 'Logic (rings) 86: \(NOT "pseudo-Frobenius" on the left\) <=== \(NOT
+    "semilocal" \).'
+  reason_right: 'Logic (rings) 86: \(NOT "pseudo-Frobenius" on the right\) <=== \(NOT
+    "semilocal" \).'
   ring: RING_000125
 PROP_000079:
   citation_left: []
@@ -862,10 +874,10 @@ PROP_000080:
   has_on_left: false
   has_on_right: false
   property: PROP_000080
-  reason_left: 'Logic (rings) 89: \(NOT "self-injective" on the left\) <=== \(NOT
-    "continuous" on the left\).'
-  reason_right: 'Logic (rings) 89: \(NOT "self-injective" on the right\) <=== \(NOT
-    "continuous" on the right\).'
+  reason_left: 'Logic (rings) 218: \(NOT "self-injective" on the left\) <=== \(NOT
+    "semiperfect" \) AND \( "orthogonally finite" \).'
+  reason_right: 'Logic (rings) 218: \(NOT "self-injective" on the right\) <=== \(NOT
+    "semiperfect" \) AND \( "orthogonally finite" \).'
   ring: RING_000125
 PROP_000081:
   citation_left: []
@@ -886,9 +898,9 @@ PROP_000082:
   has_on_left: false
   has_on_right: false
   property: PROP_000082
-  reason_left: 'Logic (rings) 390: \(NOT "perfect" on the left\) <=== \(NOT "$\pi$-regular"
+  reason_left: 'Logic (rings) 389: \(NOT "perfect" on the left\) <=== \(NOT "semilocal"
     \).'
-  reason_right: 'Logic (rings) 390: \(NOT "perfect" on the right\) <=== \(NOT "$\pi$-regular"
+  reason_right: 'Logic (rings) 389: \(NOT "perfect" on the right\) <=== \(NOT "semilocal"
     \).'
   ring: RING_000125
 PROP_000083:
@@ -910,10 +922,10 @@ PROP_000084:
   has_on_left: false
   has_on_right: false
   property: PROP_000084
-  reason_left: 'relationlogic.dl: ring=125 lacks property=84 on the left because ring=66
-    lacks property=84 on the left and is IMAGE_OF ring=125'
-  reason_right: 'relationlogic.dl: ring=125 lacks property=84 on the right because
-    ring=66 lacks property=84 on the right and is IMAGE_OF ring=125'
+  reason_left: 'Logic (rings) 111: \(NOT "duo" on the left\) <=== \(NOT "quasi-duo"
+    on the left\).'
+  reason_right: 'Logic (rings) 111: \(NOT "duo" on the right\) <=== \(NOT "quasi-duo"
+    on the right\).'
   ring: RING_000125
 PROP_000085:
   citation_left: []
@@ -992,10 +1004,10 @@ PROP_000091:
   has_on_left: false
   has_on_right: false
   property: PROP_000091
-  reason_left: 'Logic (rings) 475: \(NOT "dual" on the left\) <=== \(NOT "principally
-    injective" on the right\).'
-  reason_right: 'Logic (rings) 475: \(NOT "dual" on the right\) <=== \(NOT "principally
-    injective" on the left\).'
+  reason_left: 'Logic (rings) logical AND: ring_deduced("lacks",2,Y) <=== \( "anti-automorphic"
+    \) AND ring_deduced("lacks",1,Y).'
+  reason_right: 'Logic (rings) logical AND: ring_deduced("lacks",3,Y) <=== \( "anti-automorphic"
+    \) AND ring_deduced("lacks",1,Y).'
   ring: RING_000125
 PROP_000092:
   citation_left: []
@@ -1004,10 +1016,8 @@ PROP_000092:
   has_on_left: false
   has_on_right: false
   property: PROP_000092
-  reason_left: 'Logic (rings) 468: \(NOT "continuous" on the left\) <=== \(NOT "division
-    ring" \) AND \( "domain" \).'
-  reason_right: 'Logic (rings) 468: \(NOT "continuous" on the right\) <=== \(NOT "division
-    ring" \) AND \( "domain" \).'
+  reason_left: 'Logic (rings) logical OR: ring_deduced("lacks",2,Y) <=== ring_deduced("lacks",4,Y).'
+  reason_right: 'Logic (rings) logical OR: ring_deduced("lacks",3,Y) <=== ring_deduced("lacks",4,Y).'
   ring: RING_000125
 PROP_000093:
   citation_left: []
@@ -1052,10 +1062,10 @@ PROP_000096:
   has_on_left: false
   has_on_right: false
   property: PROP_000096
-  reason_left: 'relationlogic.dl: ring=125 lacks property=96 on the left because ring=66
-    lacks property=96 on the left and is IMAGE_OF ring=125'
-  reason_right: 'relationlogic.dl: ring=125 lacks property=96 on the right because
-    ring=66 lacks property=96 on the right and is IMAGE_OF ring=125'
+  reason_left: 'Logic (rings) 641: \(NOT "quasi-duo" on the left\) <=== \(NOT "division
+    ring" \) AND \( "primitive" on the left\).'
+  reason_right: 'Logic (rings) 641: \(NOT "quasi-duo" on the right\) <=== \(NOT "division
+    ring" \) AND \( "primitive" on the right\).'
   ring: RING_000125
 PROP_000097:
   citation_left: []
@@ -1087,10 +1097,10 @@ PROP_000099:
   has_on_left: true
   has_on_right: true
   property: PROP_000099
-  reason_left: 'Logic (rings) 634: \( "finitely generated socle" on the left\) <===
-    \(NOT "nonzero socle" on the left\).'
-  reason_right: 'Logic (rings) 634: \( "finitely generated socle" on the right\) <===
-    \(NOT "nonzero socle" on the right\).'
+  reason_left: 'Logic (rings) 115: \( "finitely generated socle" on the left\) <===
+    \( "finite uniform dimension" on the left\).'
+  reason_right: 'Logic (rings) 115: \( "finitely generated socle" on the right\) <===
+    \( "finite uniform dimension" on the right\).'
   ring: RING_000125
 PROP_000100:
   citation_left: []
@@ -1099,8 +1109,10 @@ PROP_000100:
   has_on_left: false
   has_on_right: false
   property: PROP_000100
-  reason_left: 'Logic (rings) logical OR: ring_deduced("lacks",2,Y) <=== ring_deduced("lacks",4,Y).'
-  reason_right: 'Logic (rings) logical OR: ring_deduced("lacks",3,Y) <=== ring_deduced("lacks",4,Y).'
+  reason_left: 'Logic (rings) 572: \(NOT "nonzero socle" on the left\) <=== \( "simple"
+    \) AND \(NOT "semisimple" \).'
+  reason_right: 'Logic (rings) 572: \(NOT "nonzero socle" on the right\) <=== \( "simple"
+    \) AND \(NOT "semisimple" \).'
   ring: RING_000125
 PROP_000101:
   citation_left: []
@@ -1121,10 +1133,10 @@ PROP_000102:
   has_on_left: false
   has_on_right: false
   property: PROP_000102
-  reason_left: 'Logic (rings) 246: \(NOT "cogenerator ring" on the left\) <=== \(NOT
-    "division ring" \) AND \( "domain" \).'
-  reason_right: 'Logic (rings) 246: \(NOT "cogenerator ring" on the right\) <=== \(NOT
-    "division ring" \) AND \( "domain" \).'
+  reason_left: 'Logic (rings) 202: \(NOT "cogenerator ring" on the left\) <=== \(NOT
+    "Kasch" on the left\).'
+  reason_right: 'Logic (rings) 202: \(NOT "cogenerator ring" on the right\) <=== \(NOT
+    "Kasch" on the right\).'
   ring: RING_000125
 PROP_000103:
   citation_left: []
@@ -1217,10 +1229,10 @@ PROP_000111:
   has_on_left: false
   has_on_right: false
   property: PROP_000111
-  reason_left: 'Logic (rings) 267: \(NOT "Dedekind domain" \) <=== \(NOT "commutative"
-    \).'
-  reason_right: 'Logic (rings) 267: \(NOT "Dedekind domain" \) <=== \(NOT "commutative"
-    \).'
+  reason_left: 'Logic (rings) 267: \(NOT "Dedekind domain" \) <=== \(NOT "hereditary"
+    on the left and right\).'
+  reason_right: 'Logic (rings) 267: \(NOT "Dedekind domain" \) <=== \(NOT "hereditary"
+    on the left and right\).'
   ring: RING_000125
 PROP_000114:
   citation_left: []
@@ -1365,9 +1377,9 @@ PROP_000150:
   has_on_left: false
   has_on_right: false
   property: PROP_000150
-  reason_left: 'relationlogic.dl: ring=125 lacks property=150 because ring=66 lacks
-    property=150 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 397: \(NOT "Henselian local" \) <=== \(NOT "local" \).'
+  reason_right: 'Logic (rings) 397: \(NOT "Henselian local" \) <=== \(NOT "local"
+    \).'
   ring: RING_000125
 PROP_000151:
   citation_left: []
@@ -1376,9 +1388,10 @@ PROP_000151:
   has_on_left: false
   has_on_right: false
   property: PROP_000151
-  reason_left: 'relationlogic.dl: ring=125 lacks property=151 because ring=66 lacks
-    property=151 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 400: \(NOT "periodic" \) <=== \(NOT "strongly regular"
+    \).'
+  reason_right: 'Logic (rings) 400: \(NOT "periodic" \) <=== \(NOT "strongly regular"
+    \).'
   ring: RING_000125
 PROP_000152:
   citation_left: []
@@ -1387,9 +1400,8 @@ PROP_000152:
   has_on_left: false
   has_on_right: false
   property: PROP_000152
-  reason_left: 'relationlogic.dl: ring=125 lacks property=152 because ring=66 lacks
-    property=152 and is IMAGE_OF ring=125'
-  reason_right: symmetry with left side
+  reason_left: 'Logic (rings) 399: \(NOT "Boolean" \) <=== \(NOT "periodic" \).'
+  reason_right: 'Logic (rings) 399: \(NOT "Boolean" \) <=== \(NOT "periodic" \).'
   ring: RING_000125
 PROP_000153:
   citation_left: []
@@ -1474,10 +1486,10 @@ PROP_000160:
   has_on_left: false
   has_on_right: false
   property: PROP_000160
-  reason_left: 'Logic (rings) 523: \(NOT "discrete valuation ring" \) <=== \(NOT "valuation
-    domain" \).'
-  reason_right: 'Logic (rings) 523: \(NOT "discrete valuation ring" \) <=== \(NOT
-    "valuation domain" \).'
+  reason_left: 'Logic (rings) 500: \(NOT "discrete valuation ring" \) <=== \(NOT "principal
+    ideal domain" on the left and right\).'
+  reason_right: 'Logic (rings) 500: \(NOT "discrete valuation ring" \) <=== \(NOT
+    "principal ideal domain" on the left and right\).'
   ring: RING_000125
 PROP_000161:
   citation_left: []
@@ -1531,10 +1543,10 @@ PROP_000165:
   has_on_left: false
   has_on_right: false
   property: PROP_000165
-  reason_left: 'Logic (rings) 532: \(NOT "almost maximal valuation ring" \) <=== \(NOT
-    "valuation ring" \).'
-  reason_right: 'Logic (rings) 532: \(NOT "almost maximal valuation ring" \) <===
-    \(NOT "valuation ring" \).'
+  reason_left: 'Logic (rings) 505: \(NOT "almost maximal valuation ring" \) <=== \(NOT
+    "FGC" \).'
+  reason_right: 'Logic (rings) 505: \(NOT "almost maximal valuation ring" \) <===
+    \(NOT "FGC" \).'
   ring: RING_000125
 PROP_000167:
   citation_left: []
@@ -1553,10 +1565,10 @@ PROP_000168:
   has_on_left: false
   has_on_right: false
   property: PROP_000168
-  reason_left: 'Logic (rings) 517: \(NOT "FGC" \) <=== \(NOT "finitely pseudo-Frobenius"
-    on the left and right\).'
-  reason_right: 'Logic (rings) 517: \(NOT "FGC" \) <=== \(NOT "finitely pseudo-Frobenius"
-    on the left and right\).'
+  reason_left: 'Logic (rings) 516: \(NOT "FGC" \) <=== \(NOT "Bezout" on the left
+    and right\).'
+  reason_right: 'Logic (rings) 516: \(NOT "FGC" \) <=== \(NOT "Bezout" on the left
+    and right\).'
   ring: RING_000125
 PROP_000170:
   citation_left: []
@@ -1623,8 +1635,10 @@ PROP_000176:
   has_on_left: true
   has_on_right: true
   property: PROP_000176
-  reason_left: 'Logic (rings) logical AND: ring_deduced("has",2,Y) <=== ring_deduced("has",1,Y).'
-  reason_right: 'Logic (rings) logical AND: ring_deduced("has",3,Y) <=== ring_deduced("has",1,Y).'
+  reason_left: 'Logic (rings) 562: \( "semi-Noetherian" on the left\) <=== \( "Noetherian"
+    on the left\).'
+  reason_right: 'Logic (rings) 562: \( "semi-Noetherian" on the right\) <=== \( "Noetherian"
+    on the right\).'
   ring: RING_000125
 PROP_000177:
   citation_left: []
@@ -1633,10 +1647,10 @@ PROP_000177:
   has_on_left: false
   has_on_right: false
   property: PROP_000177
-  reason_left: 'Logic (rings) 563: \(NOT "semi-Artinian" on the left\) <=== \(NOT
-    "exchange" \).'
-  reason_right: 'Logic (rings) 563: \(NOT "semi-Artinian" on the right\) <=== \(NOT
-    "exchange" \).'
+  reason_left: 'Logic (rings) 552: \(NOT "semi-Artinian" on the left\) <=== \(NOT
+    "essential socle" on the left\).'
+  reason_right: 'Logic (rings) 552: \(NOT "semi-Artinian" on the right\) <=== \(NOT
+    "essential socle" on the right\).'
   ring: RING_000125
 PROP_000178:
   citation_left: []
