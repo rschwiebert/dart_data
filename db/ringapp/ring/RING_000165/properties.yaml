@@ -450,6 +450,17 @@ PROP_000041:
   reason_left: 'Logic (rings) 223: \( "Dedekind finite" \) <=== \( "2-primal" \).'
   reason_right: 'Logic (rings) 223: \( "Dedekind finite" \) <=== \( "2-primal" \).'
   ring: RING_000165
+PROP_000042:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 37023
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000042
+  reason_left: 'relationlogic.dl: ring=165 has property=42 because it is SUBRING_OF
+    ring=192 which has property=42'
+  reason_right: symmetry with left side
+  ring: RING_000165
 PROP_000043:
   citation_left: []
   citation_right: []

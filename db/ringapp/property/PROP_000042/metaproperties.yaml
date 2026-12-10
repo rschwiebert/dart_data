@@ -8,6 +8,25 @@ METAPROP_000002:
   metaproperty: METAPROP_000002
   property: PROP_000042
   relation: null
+METAPROP_000003:
+  citation:
+  - 770
+  commutative_only: false
+  crosstable_pk: 1132
+  example: null
+  has_metaproperty: true
+  metaproperty: METAPROP_000003
+  property: PROP_000042
+  relation: null
+METAPROP_000004:
+  citation: []
+  commutative_only: false
+  crosstable_pk: 1134
+  example: null
+  has_metaproperty: false
+  metaproperty: METAPROP_000004
+  property: PROP_000042
+  relation: 16
 METAPROP_000005:
   citation: []
   commutative_only: false
@@ -25,6 +44,15 @@ METAPROP_000006:
   example: null
   has_metaproperty: true
   metaproperty: METAPROP_000006
+  property: PROP_000042
+  relation: null
+METAPROP_000010:
+  citation: []
+  commutative_only: false
+  crosstable_pk: 1133
+  example: null
+  has_metaproperty: true
+  metaproperty: METAPROP_000010
   property: PROP_000042
   relation: null
 METAPROP_000012:
