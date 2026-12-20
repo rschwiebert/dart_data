@@ -1,0 +1,11 @@
+citation: []
+description: $R$ is the ring of germs at 0 of $\mathbb R$-analytic functions from
+  $\mathbb R\to \mathbb R$
+is_commutative: true
+keywords:
+- KWD_000070
+- KWD_000016
+krull_dim: (unknown)
+name: Ring of germs of real-analytic functions on $\mathbb R$ at 0
+notes: null
+optional_template: ''

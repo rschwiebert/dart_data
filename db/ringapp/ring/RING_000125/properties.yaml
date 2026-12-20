@@ -553,11 +553,12 @@ PROP_000051:
   citation_left: []
   citation_right: []
   crosstable_pk: 36732
-  has_on_left: null
-  has_on_right: null
+  has_on_left: false
+  has_on_right: false
   property: PROP_000051
-  reason_left: null
-  reason_right: null
+  reason_left: 'relationlogic.dl: ring=125 lacks property=51 because ring=66 lacks
+    property=51 and is SUBRING_OF ring=125'
+  reason_right: symmetry with left side
   ring: RING_000125
 PROP_000052:
   citation_left: []

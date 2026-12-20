@@ -8,5 +8,5 @@ keywords:
 krull_dim: null
 name: '$C^\infty_0(\mathbb R)$: the ring of germs of smooth functions on $\mathbb
   R$ at $0$'
-notes: null
+notes: Non-Noetherian and local, with principal maximal ideal
 optional_template: ''

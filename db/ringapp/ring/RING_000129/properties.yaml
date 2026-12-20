@@ -1482,6 +1482,18 @@ PROP_000144:
   reason_left: 'Logic 370: Abelian ===> compressible'
   reason_right: 'Logic 370: Abelian ===> compressible'
   ring: RING_000129
+PROP_000145:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 37362
+  has_on_left: true
+  has_on_right: true
+  property: PROP_000145
+  reason_left: 'Logic (rings) 649: \( "Goldman domain" \) <=== \( "discrete valuation
+    ring" \).'
+  reason_right: 'Logic (rings) 649: \( "Goldman domain" \) <=== \( "discrete valuation
+    ring" \).'
+  ring: RING_000129
 PROP_000146:
   citation_left: []
   citation_right: []

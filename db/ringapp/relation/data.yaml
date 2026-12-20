@@ -1261,3 +1261,23 @@ RINGRELATION_000661:
   note: ''
   relation_type: SUBRING_OF
   second: RING_000224
+RINGRELATION_000662:
+  first: RING_000155
+  note: ''
+  relation_type: SUBRING_OF
+  second: RING_000225
+RINGRELATION_000663:
+  first: RING_000226
+  note: ''
+  relation_type: SUBRING_OF
+  second: RING_000155
+RINGRELATION_000664:
+  first: RING_000226
+  note: ''
+  relation_type: SUBRING_OF
+  second: RING_000027
+RINGRELATION_000665:
+  first: RING_000027
+  note: ''
+  relation_type: COMPLETION_OF
+  second: RING_000226
