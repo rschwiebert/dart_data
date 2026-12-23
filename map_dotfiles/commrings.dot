@@ -1,11 +1,12 @@
 strict digraph {
-    label=<Commutative ring properties<br/>(© Database of Ring Theory; Last updated 2026-11-15)>
+    label=<Commutative ring properties<br/>(© Database of Ring Theory; Last updated 2026-12-23)>
     URL="https://ringtheory.herokuapp.com/";
     labelloc=top
 	graph [pad="0.5", ranksep="2.000"];
 	Zorn -> potent
 	"Jacobson" -> "rad-nil"
 	"self-injective" -> cohopfian
+	Baer -> "quasi-continuous=CS"
 	"principal ideal domain" -> "principal ideal ring"
 	Kasch -> "nonzero socle"
 	Rickart -> semiprime
@@ -33,7 +34,7 @@ strict digraph {
 	"principal ideal domain" -> "unique factorization domain"
 	"N-1" -> domain
 	"unique factorization domain" -> "GCD domain"
-	continuous -> "quasi-continuous"
+	continuous -> "quasi-continuous=CS"
 	"FI-injective" -> "principally injective"
 	finite -> Artinian
 	"essential socle" -> "nonzero socle"
@@ -60,7 +61,6 @@ strict digraph {
 	"local complete intersection" -> local
 	periodic -> "von Neumann regular"
 	"principal ideal domain" -> "Dedekind domain"
-	"quasi-continuous" -> CS
 	semiprimitive -> semiprime
 	domain -> connected
 	"valuation ring" -> serial
@@ -112,7 +112,7 @@ strict digraph {
 	"strongly $\pi$-regular" -> Zorn
 	dual -> "FI-injective"
 	"Prufer domain" -> distributive
-	"Ikeda-Nakayama" -> "quasi-continuous"
+	"Ikeda-Nakayama" -> "quasi-continuous=CS"
 	semiperfect -> semiregular
 	"principal ideal domain" -> "Bezout domain"
 	"stable range 1" -> "stably finite"
@@ -197,7 +197,7 @@ strict digraph {
 	"valuation ring" -> Bezout
 	domain -> Goldie
 	uniform -> connected
-	uniform -> "quasi-continuous"
+	uniform -> "quasi-continuous=CS"
 	continuous -> semiregular
 	Goldie -> "finite uniform dimension"
 	Artinian -> semiprimary

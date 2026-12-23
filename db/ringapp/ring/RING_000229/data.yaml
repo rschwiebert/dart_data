@@ -1,0 +1,11 @@
+citation: []
+description: The Dorroh extension of $\oplus_{i=0}^\infty\mathbb Q$ by the ring <a
+  href="/rings/ring/221">$R_{221}$</a>
+is_commutative: true
+keywords:
+- KWD_000020
+- KWD_000079
+krull_dim: (unknown)
+name: $D(R_{221},\oplus_{i=0}^\infty\mathbb Q)$
+notes: null
+optional_template: ''

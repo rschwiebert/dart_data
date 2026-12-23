@@ -1,0 +1,8 @@
+active: true
+citation: []
+concs: ring_deduced("has",1,109)
+hyps: ring_deduced("has",0,1) AND ring_deduced("has",4,110)
+readable: ring is commutative AND ring is CS on the left or right ===> ring is quasi-continuous
+  on the left and right
+symmetric: true
+variety: 0
