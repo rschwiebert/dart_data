@@ -1,0 +1,13 @@
+citation: []
+description: $R$ is the subring of $\prod_{i=0}^\infty\mathbb Q$ consisting of elements
+  that are eventually periodic.
+is_commutative: true
+keywords:
+- KWD_000020
+- KWD_000011
+- KWD_000079
+- KWD_000007
+krull_dim: (unknown)
+name: Eventually periodic sequences in $\mathbb Q$
+notes: null
+optional_template: ''

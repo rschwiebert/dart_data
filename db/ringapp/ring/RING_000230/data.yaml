@@ -1,0 +1,13 @@
+citation: []
+description: $R$ is the subring of $\prod_{i=0}^\infty\mathbb Q$ consisting of elements
+  for which only finitely many positions are in $\mathbb Q\setminus \mathbb Z$.
+is_commutative: true
+keywords:
+- KWD_000020
+- KWD_000011
+- KWD_000080
+- KWD_000079
+krull_dim: (unknown)
+name: Restricted direct product of $\mathbb Q$'s in $\mathbb Z$'s.
+notes: null
+optional_template: ''
