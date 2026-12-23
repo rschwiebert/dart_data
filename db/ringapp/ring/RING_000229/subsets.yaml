@@ -33,14 +33,14 @@ SUBSET_000007:
   crosstable_pk: 1295
   reason: null
   ring: RING_000229
-  subset: socle is $\oplus_{i=0}^\infty}\mathbb Q$
+  subset: socle is $\oplus_{i=0}^\infty\mathbb Q$
   subset_type: SUBSET_000007
 SUBSET_000008:
   citation: []
   crosstable_pk: 1296
   reason: null
   ring: RING_000229
-  subset: socle is $\oplus_{i=0}^\infty}\mathbb Q$
+  subset: socle is $\oplus_{i=0}^\infty\mathbb Q$
   subset_type: SUBSET_000008
 SUBSET_000011:
   citation: []
