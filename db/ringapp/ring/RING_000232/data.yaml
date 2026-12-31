@@ -20,7 +20,6 @@ keywords:
 krull_dim: (unknown)
 name: Left-not-right PCI domain
 notes: Countable left principal ideal domain (hence left Noetherian and left Ore)
-  that is a simple       left PCI domain and left V-domain, but is not right Ore,
-  not right Noetherian, not right PCI,       and not a right V-domain. Adapted from
-  vlad902/left-pci-v-domain-not-right-pci-v-domain.
+  that is a simple left PCI domain and left V-domain, but is not right Ore, not right
+  Noetherian, not right PCI, and not a right V-domain. Adapted from vlad902/left-pci-v-domain-not-right-pci-v-domain.
 optional_template: ''
