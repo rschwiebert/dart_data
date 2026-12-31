@@ -18,7 +18,7 @@ keywords:
 - KWD_000026
 - KWD_000027
 krull_dim: (unknown)
-name: Left PCI domain that is not right PCI (and not right V)
+name: Left-not-right PCI domain
 notes: Countable left principal ideal domain (hence left Noetherian and left Ore)
   that is a simple       left PCI domain and left V-domain, but is not right Ore,
   not right Noetherian, not right PCI,       and not a right V-domain. Adapted from
