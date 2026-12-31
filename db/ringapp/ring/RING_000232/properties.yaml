@@ -733,33 +733,36 @@ PROP_000067:
   citation_right: []
   crosstable_pk: 38322
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000067
   reason_left: 'Logic (rings) 221: \( "Bezout" on the left\) <=== \( "principal ideal
     ring" on the left\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 52: \(NOT "Bezout" on the right\) <=== \(NOT "Bezout
+    domain" on the right\) AND \( "domain" \).'
   ring: RING_000232
 PROP_000068:
   citation_left: []
   citation_right: []
   crosstable_pk: 38323
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000068
   reason_left: 'Logic (rings) 600: \( "Bezout domain" on the left\) <=== \( "principal
     ideal domain" on the left\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 186: \(NOT "Bezout domain" on the right\) <=== \(NOT
+    "Ore domain" on the right\).'
   ring: RING_000232
 PROP_000069:
   citation_left: []
   citation_right: []
   crosstable_pk: 38287
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000069
   reason_left: 'Logic (rings) 56: \( "Ore domain" on the left\) <=== \( "Ore ring"
     on the left\) AND \( "domain" \).'
-  reason_right: null
+  reason_right: 'Logic (rings) 56: \(NOT "Ore domain" on the right\) <=== \(NOT "Ore
+    ring" on the right\).'
   ring: RING_000232
 PROP_000070:
   citation_left: []
@@ -939,22 +942,24 @@ PROP_000085:
   citation_right: []
   crosstable_pk: 38293
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000085
   reason_left: 'Logic (rings) 116: \( "finite uniform dimension" on the left\) <===
     \( "Goldie" on the left\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 116: \(NOT "finite uniform dimension" on the right\)
+    <=== \(NOT "Goldie" on the right\) AND \( "ACC annihilator" on the right\).'
   ring: RING_000232
 PROP_000086:
   citation_left: []
   citation_right: []
   crosstable_pk: 38294
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000086
   reason_left: 'Logic (rings) 10: \( "Goldie" on the left\) <=== \( "Noetherian" on
     the left\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 254: \(NOT "Goldie" on the right\) <=== \(NOT "Ore
+    ring" on the right\) AND \( "semiprime" \).'
   ring: RING_000232
 PROP_000087:
   citation_left: []
@@ -1041,7 +1046,7 @@ PROP_000094:
   citation_right: []
   crosstable_pk: 38298
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000094
   reason_left: 'Logic (rings) 254: \( "Ore ring" on the left\) <=== \( "Goldie" on
     the left\) AND \( "semiprime" \).'
@@ -1155,27 +1160,40 @@ PROP_000103:
   reason_right: 'Logic (rings) 213: \(NOT "finitely cogenerated" on the right\) <===
     \(NOT "semisimple" \) AND \( "semiprime" \).'
   ring: RING_000232
+PROP_000104:
+  citation_left: []
+  citation_right: []
+  crosstable_pk: 38325
+  has_on_left: null
+  has_on_right: false
+  property: PROP_000104
+  reason_left: null
+  reason_right: 'Logic (rings) 225: \(NOT "distributive" on the right\) <=== \(NOT
+    "uniform" on the right\) AND \( "prime" \).'
+  ring: RING_000232
 PROP_000105:
   citation_left: []
   citation_right: []
   crosstable_pk: 38301
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000105
   reason_left: 'Logic (rings) 458: \( "uniform" on the left\) <=== \( "CS" on the
     left\) AND \( "strongly connected" \).'
-  reason_right: null
+  reason_right: 'Logic (rings) 165: \(NOT "uniform" on the right\) <=== \(NOT "finite
+    uniform dimension" on the right\).'
   ring: RING_000232
 PROP_000106:
   citation_left: []
   citation_right: []
   crosstable_pk: 38302
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000106
   reason_left: 'Logic (rings) 55: \( "Ikeda-Nakayama" on the left\) <=== \( "Ore domain"
     on the left\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 158: \(NOT "Ikeda-Nakayama" on the right\) <=== \(NOT
+    "quasi-continuous" on the right\).'
   ring: RING_000232
 PROP_000107:
   citation_left: []
@@ -1206,22 +1224,24 @@ PROP_000109:
   citation_right: []
   crosstable_pk: 38304
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000109
   reason_left: 'Logic (rings) 158: \( "quasi-continuous" on the left\) <=== \( "Ikeda-Nakayama"
     on the left\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 157: \(NOT "quasi-continuous" on the right\) <=== \(NOT
+    "CS" on the right\).'
   ring: RING_000232
 PROP_000110:
   citation_left: []
   citation_right: []
   crosstable_pk: 38305
   has_on_left: true
-  has_on_right: null
+  has_on_right: false
   property: PROP_000110
   reason_left: 'Logic (rings) 157: \( "CS" on the left\) <=== \( "quasi-continuous"
     on the left\).'
-  reason_right: null
+  reason_right: 'Logic (rings) 458: \(NOT "CS" on the right\) <=== \(NOT "uniform"
+    on the right\) AND \( "strongly connected" \).'
   ring: RING_000232
 PROP_000111:
   citation_left: []
@@ -1604,8 +1624,8 @@ PROP_000162:
   has_on_left: false
   has_on_right: false
   property: PROP_000162
-  reason_left: 'Logic (rings) ?: \(NOT "anti-automorphic" \) <=== +disconnected1().'
-  reason_right: 'Logic (rings) ?: \(NOT "anti-automorphic" \) <=== +disconnected1().'
+  reason_left: Has PCI on left but not on right
+  reason_right: Has PCI on left but not on right
   ring: RING_000232
 PROP_000163:
   citation_left: []
